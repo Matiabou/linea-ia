@@ -178,7 +178,7 @@ footer p{color:#aab2c0;margin-top:10px}
       <div class="board" aria-label="Estado de esta edición">
         <div><span>Última actualización</span><b>16 dic 2026 · 20:30 (ARG)</b></div>
         <div><span>Cambios en el mapa esta semana</span><b id="nChg">0</b></div>
-        <div><span>Noticias revisadas (7 al 16 dic)</span><b id="nNews">0</b></div>
+        <div><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
       </div>
       <div class="cta">
         <a class="btn p" href="#herramientas"><i data-lucide="compass"></i>Qué IA usar</a>
@@ -494,7 +494,10 @@ $('filters').addEventListener('click', e => { const b = e.target.closest('[data-
 
 $('nChg').textContent = CHANGES.length;
 $('nNews').textContent = NEWS.length;
-if (tk === EDITION) $('liveTxt').textContent = 'Actualizado hoy, miércoles 16 de diciembre';
+{ const ed = pd(EDITION).toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  $('liveTxt').textContent = tk === EDITION ? 'Actualizado hoy, ' + pd(EDITION).toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}) : 'Edición del ' + ed;
+  const ds = NEWS.map(n => n.d).sort(), sh = s => pd(s).toLocaleDateString('es-AR',{day:'numeric',month:'short'});
+  $('nRange').textContent = `Noticias revisadas (${sh(ds[0])} al ${sh(ds[ds.length-1])})`; }
 
 drawCats(); drawTabs(); drawLine(); drawNews();
 }
