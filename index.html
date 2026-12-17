@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">16 dic 2026 · 20:30 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">17 dic 2026 · 08:39 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-16';
+const EDITION = '2026-12-17';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -407,7 +407,7 @@ const CATS = [
   alts:[{n:'Codex',by:'OpenAI · GPT-6.3 Astra',w:'Ideal si ya pagás ChatGPT; tareas en la nube y control desde el celular.'},{n:'Cursor',by:'Editor',w:'Para ver y corregir al agente línea por línea dentro del editor.'},{n:'GitHub Copilot',by:'GitHub',w:'Más de 30 modelos; ya suma GPT-6.3 Astra. El mejor precio para equipos.'},{n:'Antigravity',by:'Google · Gemini',w:'Si construís sobre Google Cloud, Android o Firebase.'}],
   tip:'Sonnet 5.5 para el día a día; Opus 5.5 para migraciones grandes o arquitectura.'},
  {id:'i',n:'Imagen',q:'Ilustración, foto, edición',c:'--i',i:'image',
-  top:{n:'Nano Banana 3',by:'Google · Gemini',w:'Edita un solo objeto, separa en capas, genera fondos transparentes y copia tu estilo.',nw:'8 dic'},
+  top:{n:'Nano Banana 3',by:'Google · Gemini',w:'Edita un solo objeto, separa en capas, genera fondos transparentes y copia tu estilo.'},
   alts:[{n:'Midjourney V9',by:'Midjourney',w:'La mejor estética artística y cinematográfica. Nueva versión por defecto.'},{n:'GPT Image 2.6',by:'OpenAI',w:'Muy preciso con texto dentro de la imagen.'},{n:'Ideogram 4.6',by:'Ideogram',w:'Pósters y tipografía; su versión Dev es abierta y corre en una GPU de 24 GB.'}],
   tip:'Nano Banana 3 sale nativo en 1K y 2K; el 4K y 8K son reescalados.'},
  {id:'v',n:'Video',q:'Clips, publicidad, trailers',c:'--v',i:'clapperboard',
@@ -435,14 +435,12 @@ const CATS = [
   alts:[{n:'Google Stitch',by:'Google Labs',w:'Pantallas de apps; 550 generaciones gratis por mes.'},{n:'Figma AI',by:'Figma',w:'Para equipos de producto que ya diseñan en Figma.'},{n:'Lovable',by:'Lovable',w:'Apps completas sin programar, con buen diseño.'}],
   tip:'Diseñá primero, después pasale el diseño a un agente de código.'},
  {id:'g',n:'Agentes y automatización',q:'Que la IA haga tareas sola',c:'--g',i:'bot',
-  top:{n:'Gemini Agent',by:'Google',w:'Hace tareas dentro de la conversación y ahora deja elegir modelo, incluso Claude.',nw:'9 dic'},
+  top:{n:'Gemini Agent',by:'Google',w:'Hace tareas dentro de la conversación y ahora deja elegir modelo, incluso Claude.'},
   alts:[{n:'Skydive',by:'OpenAI',w:'Controlás la Mac hablando. ChatGPT Plus en adelante.',nw:'14 dic'},{n:'Hermes Agent 1.0',by:'Nous Research',w:'Agente abierto (MIT) que mejora con el uso.'},{n:'Zapier',by:'Zapier',w:'Conecta tus apps con pasos de IA, sin código.'}],
   tip:'Dale a cada agente solo los permisos que necesita y aprobá a mano las acciones sensibles.'}
 ];
 
 const CHANGES = [
- {c:'--i',i:'image',t:'Nano Banana 3 pasa al primer puesto en Imagen',s:'8 dic · antes: Nano Banana 2.1'},
- {c:'--i',i:'image',t:'Midjourney V9 entra como alternativa',s:'9 dic · reemplaza a V7'},
  {c:'--t',i:'message-square',t:'GPT-6.3 Astra, nuevo número uno en Texto',s:'11 dic · mismo precio que 6.2'},
  {c:'--m',i:'music',t:'Lyria 4 se suma a Música',s:'16 dic · edita por secciones'},
  {c:'--g',i:'bot',t:'Skydive y Gemini en Mac entran en Agentes',s:'14 y 16 dic · control por voz y uso del escritorio'},
@@ -453,9 +451,23 @@ const TAGS = {Modelo:['--t','cpu'],Herramienta:['--i','wrench'],Agentes:['--g','
 const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/'],
  weekly:['AI Weekly · 16 dic','https://aiweekly.co/ai-news-today/edition/2026-12-16'],
  bfw:['Build Fast with AI · semana del 13 dic','https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026'],
- gab:['GenAI Brief · semana 50','https://www.genaibrief.com/ai-news/weekly/2026-w50/']};
+ gab:['GenAI Brief · semana 50','https://www.genaibrief.com/ai-news/weekly/2026-w50/'],
+ devto:['AI Daily Digest · 17 dic','https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498'],
+ daim:['Daimonia · 17 dic','https://daimonia.ai/ai-news/2026-12-17/'],
+ neowin:['Neowin · 16 dic','https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/'],
+ gblog:['Blog de Google · 16 dic','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/'],
+ cbs:['CBS News · 16 dic','https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/'],
+ hill:['The Hill · 16 dic','https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/'],
+ tc:['TechCrunch · 16 dic','https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/'],
+ beri:['Beri · 16 dic','https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist']};
 
 const NEWS = [
+ {d:'2026-12-16',g:'Seguridad',h:1,t:'Google DeepMind presenta Gemini Titanium, su modelo de ciberseguridad',y:'La IA para encontrar y parchar fallas, en manos de defensores verificados.',x:'Según Google, en pruebas con el equipo de Chrome encontró cinco veces más vulnerabilidades verificadas que modelos de su nivel. El acceso es restringido, a través de Fairwind Beacon, para operadores de infraestructura crítica, gobiernos aliados e investigadores autorizados.',s:['devto','neowin','daim']},
+ {d:'2026-12-16',g:'Modelo',h:1,t:'Gemini Live 1 y Live Duplex 1: voz que escucha mientras habla',y:'Conversaciones por voz más naturales, que reaccionan a lo que ven en video o en pantalla.',x:'Live Duplex 1 es el primer modelo full-duplex de Google: ve, escucha y habla a la vez (por ahora, sobre todo en inglés). Live 1 es para agentes de voz en más de 70 idiomas. Los dos se prueban en Google AI Studio y la API; Live 1 llega también a la app de Gemini en el celular.',s:['gblog','daim']},
+ {d:'2026-12-16',g:'Regulación',h:1,t:'Cuatro estados de EE.UU. demandan a los grandes laboratorios de IA',y:'Piden frenar los modelos de “alto riesgo” hasta que un tercero verifique que son seguros.',x:'Kentucky, New Hampshire, Nuevo México y Rhode Island demandaron a Anthropic, Google, Meta, OpenAI, SpaceX, Alibaba, DeepSeek, Moonshot AI y Z.ai ante un tribunal federal de Rhode Island.',s:['cbs','daim']},
+ {d:'2026-12-16',g:'Regulación',h:0,t:'Google paga USD 1.000 millones por dar Gemini a menores de 13',y:'Padres y escuelas van a poder apagar la IA en la Búsqueda y en Gemini.',x:'Acuerdo con la FTC por ofrecer Gemini a chicos sin permiso de los padres. Es el mayor acuerdo por privacidad infantil hasta ahora.',s:['hill','devto']},
+ {d:'2026-12-16',g:'Negocio',h:0,t:'Replit compra Cline, el agente de código abierto',y:'Si usás Cline, la extensión sigue andando, pero los créditos terminan el 15 de enero.',x:'Pago en acciones, la compra más grande de Replit. Cline sigue siendo open source (Apache 2.0) y funciona con tu propio proveedor de modelos. Créditos, ClinePass y planes Teams dejan de funcionar el 15 de enero de 2027.',s:['devto','beri']},
+ {d:'2026-12-16',g:'Herramienta',h:0,t:'Adobe suma un interruptor para apagar la IA generativa',y:'Podés usar Photoshop y Lightroom sin funciones generativas.',x:'La opción empieza por Photoshop y Lightroom y se va a extender al resto de Creative Cloud.',s:['tc','daim']},
  {d:'2026-12-16',g:'Modelo',h:1,t:'Google lanza Lyria 4 para crear y editar música',y:'Podés subir tus grabaciones y pedir cambios en una sección o un instrumento.',x:'Genera temas de hasta cinco minutos con un esquema por secciones. Disponible en Flow Music, AI Studio, la API de Gemini y la app de Gemini.',s:['neuron','weekly']},
  {d:'2026-12-16',g:'Herramienta',h:0,t:'Claude Code suma conversaciones por voz',y:'Programar describiendo la tarea en voz alta, sin teclear.',x:'Beta para los planes Pro, Max, Ultra y Team, en sesiones web y de escritorio.',s:['neuron']},
  {d:'2026-12-16',g:'Agentes',h:1,t:'Gemini ya puede usar tu Mac, gratis',y:'El uso del escritorio deja de ser exclusivo de los planes pagos.',x:'Para cuentas personales en Estados Unidos, India, Japón y Corea del Sur. Pide permisos por app y aprobación para acciones sensibles.',s:['neuron','weekly']},
