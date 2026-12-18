@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">17 dic 2026 · 08:39 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">18 dic 2026 · 08:55 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,11 +395,11 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-17';
+const EDITION = '2026-12-18';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
-  top:{n:'GPT-6.3 Astra',by:'OpenAI · ChatGPT',w:'El nuevo modelo insignia: más de un millón de tokens de contexto y un modo que trabaja hasta 24 h en un problema.',nw:'11 dic'},
+  top:{n:'GPT-6.3 Astra',by:'OpenAI · ChatGPT',w:'El nuevo modelo insignia: más de un millón de tokens de contexto y un modo que trabaja hasta 24 h en un problema.'},
   alts:[{n:'Claude Opus 5.5',by:'Anthropic',w:'Textos largos, análisis fino y documentos complejos.'},{n:'Gemini 4',by:'Google',w:'Muy fuerte en imagen, audio y video, y conectado a Gmail, Drive y Docs.'}],
   tip:'Para trabajo diario los tres sirven. Elegí por ecosistema: el que ya pagás o el que se integra con tus herramientas.'},
  {id:'c',n:'Programación',q:'Apps, webs, scripts, bugs',c:'--c',i:'code-xml',
@@ -412,7 +412,7 @@ const CATS = [
   tip:'Nano Banana 3 sale nativo en 1K y 2K; el 4K y 8K son reescalados.'},
  {id:'v',n:'Video',q:'Clips, publicidad, trailers',c:'--v',i:'clapperboard',
   top:{n:'Veo 3.1',by:'Google',w:'La mejor calidad general, con audio nativo sincronizado.'},
-  alts:[{n:'Kling 4.0',by:'Kuaishou',w:'Mejor precio: clips de hasta 30 s en 4K con sonido estéreo.'},{n:'Runway Gen-4.5',by:'Runway',w:'Máximo control creativo para posproducción.'},{n:'Google Flow',by:'Google',w:'La opción gratis: 50 créditos por día.'}],
+  alts:[{n:'Kling 4.0',by:'Kuaishou',w:'Mejor precio: clips de hasta 30 s en 4K con sonido estéreo.'},{n:'Muse Video 2',by:'Meta',w:'Clips de hasta 30 s con sonido; primero en 5 de 6 rankings de Artificial Analysis.',nw:'16 dic'},{n:'Runway Gen-4.5',by:'Runway',w:'Máximo control creativo para posproducción.'},{n:'Google Flow',by:'Google',w:'La opción gratis: 50 créditos por día.'}],
   tip:'Sora 2 ya no está: OpenAI retiró su API el 24 de septiembre de 2026.'},
  {id:'a',n:'Voz y audio',q:'Locución, doblaje, transcribir',c:'--a',i:'mic',
   top:{n:'ElevenLabs',by:'Eleven v3',w:'Voces realistas, clonación y doblaje a otros idiomas.'},
@@ -441,7 +441,7 @@ const CATS = [
 ];
 
 const CHANGES = [
- {c:'--t',i:'message-square',t:'GPT-6.3 Astra, nuevo número uno en Texto',s:'11 dic · mismo precio que 6.2'},
+ {c:'--v',i:'clapperboard',t:'Muse Video 2 de Meta se suma a Video',s:'16 dic · clips de 30 s con sonido'},
  {c:'--m',i:'music',t:'Lyria 4 se suma a Música',s:'16 dic · edita por secciones'},
  {c:'--g',i:'bot',t:'Skydive y Gemini en Mac entran en Agentes',s:'14 y 16 dic · control por voz y uso del escritorio'},
  {c:'--c',i:'code-xml',t:'Claude Code ahora acepta voz',s:'16 dic · beta en web y desktop'}
@@ -459,9 +459,28 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  cbs:['CBS News · 16 dic','https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/'],
  hill:['The Hill · 16 dic','https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/'],
  tc:['TechCrunch · 16 dic','https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/'],
+ dec17:['The Decoder · 17 dic','https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/'],
+ tcmeta:['TechCrunch · 16 dic','https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/'],
+ engad:['Engadget · 16 dic','https://engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses'],
+ n17:['The Neuron · 17 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/'],
+ decpi:['The Decoder · 17 dic','https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/'],
+ dealr:['Dealroom · 16 dic','https://dealroom.co/news/182611-physical-intelligence-raises-1-5b-at-20-6b-to-build-robot-brains/'],
+ sang:['SiliconANGLE · 16 dic','https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/'],
+ circ:['Daily Circuit · 17 dic','https://clearintelligence.substack.com/p/daily-circuit-december-17-2026'],
+ rust:['Changelog de Claude · 16 dic','https://claude.com/changelog/rust-sdk-for-claude-api'],
+ unite:['Unite AI · 16 dic','https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/'],
+ aien:['AI eNews · 17 dic','https://aienews.org/digest/2026-12-17/'],
+ bloom:['Bloomberg · 17 dic','https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate'],
  beri:['Beri · 16 dic','https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist']};
 
 const NEWS = [
+ {d:'2026-12-17',g:'Regulación',h:0,t:'EE.UU. va a fondo con el contrabando de chips de NVIDIA',y:'El control de exportación de chips para IA se endurece.',x:'Ante el Comité Bancario del Senado, el secretario de Comercio Howard Lutnick dijo que Alice Huang, ex ejecutiva de Megaspeed, va a ser acusada formalmente “muy pronto”. El senador Mark Warner, además, va a investigar si el contrabando llegó a empresas ligadas a la matriz de Megaspeed.',s:['bloom','n17']},
+ {d:'2026-12-16',g:'Modelo',h:1,t:'Meta lanza Muse Video 2 y Muse Image 2',y:'Un nuevo candidato fuerte para hacer video con IA, con sonido incluido.',x:'Muse Video 2 genera clips de 4 a 30 segundos en 720p con audio sincronizado, a USD 0,08 por segundo, y puede continuar una escena desde el último cuadro. Artificial Analysis lo ubica primero en cinco de sus seis rankings de video. Muse Image 2 mejora el realismo y el texto, a USD 0,01 por imagen. Los dos están en la app Muse y en la API.',s:['dec17','tcmeta']},
+ {d:'2026-12-16',g:'Agentes',h:0,t:'Muse, el agente de Meta, llega a sus anteojos',y:'Un asistente que ve lo que ves y te ayuda, por ejemplo, a comprarlo.',x:'Beta en Estados Unidos para Ray-Ban Meta, Oakley Meta y Meta Glasses. Hay que elegir entre Muse y Meta AI (uno a la vez), tiene un cupo semanal gratis y todavía no hace llamadas, mensajes ni navegación.',s:['engad','n17']},
+ {d:'2026-12-16',g:'Modelo',h:1,t:'Physical Intelligence presenta π1 y levanta USD 1.500 millones',y:'Los robots empiezan a encadenar tareas largas, como cocinar o desempacar.',x:'π1 es su primer modelo entrenado con movimientos de robots junto con texto, imagen y video. En pruebas internas sostuvo tareas de casi siete minutos, contra 39 segundos del anterior. La ronda, liderada por Avenir y Lux Capital, la valúa en USD 20.600 millones.',s:['decpi','dealr','circ']},
+ {d:'2026-12-16',g:'Negocio',h:0,t:'Databricks levanta USD 4.000 millones y ya vale 236.000 millones',y:'La plata sigue yendo a las plataformas de datos para IA.',x:'Ronda liderada por TPG. Sus ingresos anualizados superan los USD 8.000 millones. Va a invertir en sus asistentes Genie y en Unity Ontology, y no descarta compras.',s:['sang','circ']},
+ {d:'2026-12-16',g:'Herramienta',h:0,t:'Claude estrena SDK oficial para Rust',y:'Si programás en Rust, ya no hace falta una librería no oficial.',x:'Beta pública para usar la API de Messages y Claude Managed Agents. Se instala con cargo add anthropic. Puede tener cambios incompatibles antes de la versión 1.0.',s:['rust','n17']},
+ {d:'2026-12-16',g:'Negocio',h:0,t:'Character.AI se vende por USD 24,7 millones',y:'Si la usás, conservás tu cuenta, tus personajes y tus chats.',x:'Un juez de quiebras aprobó la venta de la app a Smirks and Pangs Acquisition, respaldada por Octave, por sobre una oferta de USD 40 millones que quedó descalificada. Las cuentas y datos de menores de 18 no se transfieren.',s:['unite','aien']},
  {d:'2026-12-16',g:'Seguridad',h:1,t:'Google DeepMind presenta Gemini Titanium, su modelo de ciberseguridad',y:'La IA para encontrar y parchar fallas, en manos de defensores verificados.',x:'Según Google, en pruebas con el equipo de Chrome encontró cinco veces más vulnerabilidades verificadas que modelos de su nivel. El acceso es restringido, a través de Fairwind Beacon, para operadores de infraestructura crítica, gobiernos aliados e investigadores autorizados.',s:['devto','neowin','daim']},
  {d:'2026-12-16',g:'Modelo',h:1,t:'Gemini Live 1 y Live Duplex 1: voz que escucha mientras habla',y:'Conversaciones por voz más naturales, que reaccionan a lo que ven en video o en pantalla.',x:'Live Duplex 1 es el primer modelo full-duplex de Google: ve, escucha y habla a la vez (por ahora, sobre todo en inglés). Live 1 es para agentes de voz en más de 70 idiomas. Los dos se prueban en Google AI Studio y la API; Live 1 llega también a la app de Gemini en el celular.',s:['gblog','daim']},
  {d:'2026-12-16',g:'Regulación',h:1,t:'Cuatro estados de EE.UU. demandan a los grandes laboratorios de IA',y:'Piden frenar los modelos de “alto riesgo” hasta que un tercero verifique que son seguros.',x:'Kentucky, New Hampshire, Nuevo México y Rhode Island demandaron a Anthropic, Google, Meta, OpenAI, SpaceX, Alibaba, DeepSeek, Moonshot AI y Z.ai ante un tribunal federal de Rhode Island.',s:['cbs','daim']},
