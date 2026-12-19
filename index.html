@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">18 dic 2026 · 08:55 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">19 dic 2026 · 08:40 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-18';
+const EDITION = '2026-12-19';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -432,7 +432,7 @@ const CATS = [
   tip:'Abrí siempre las fuentes de los datos clave: la IA puede citar mal.'},
  {id:'u',n:'Diseño y webs',q:'Interfaces, landings, prototipos',c:'--u',i:'pen-tool',
   top:{n:'Claude Design',by:'Anthropic',w:'Layouts, prototipos y presentaciones a partir de una descripción.'},
-  alts:[{n:'Google Stitch',by:'Google Labs',w:'Pantallas de apps; 550 generaciones gratis por mes.'},{n:'Figma AI',by:'Figma',w:'Para equipos de producto que ya diseñan en Figma.'},{n:'Lovable',by:'Lovable',w:'Apps completas sin programar, con buen diseño.'}],
+  alts:[{n:'Google Stitch',by:'Google Labs',w:'Pantallas de apps; 550 generaciones gratis por mes.'},{n:'Figma AI',by:'Figma',w:'Para equipos de producto que ya diseñan en Figma.'},{n:'Lovable',by:'Lovable',w:'Apps completas sin programar, ahora también nativas para iOS y Android.',nw:'17 dic'}],
   tip:'Diseñá primero, después pasale el diseño a un agente de código.'},
  {id:'g',n:'Agentes y automatización',q:'Que la IA haga tareas sola',c:'--g',i:'bot',
   top:{n:'Gemini Agent',by:'Google',w:'Hace tareas dentro de la conversación y ahora deja elegir modelo, incluso Claude.'},
@@ -441,6 +441,7 @@ const CATS = [
 ];
 
 const CHANGES = [
+ {c:'--u',i:'pen-tool',t:'Lovable ahora hace apps nativas para celular',s:'17 dic · iOS y Android, en todos los planes'},
  {c:'--v',i:'clapperboard',t:'Muse Video 2 de Meta se suma a Video',s:'16 dic · clips de 30 s con sonido'},
  {c:'--m',i:'music',t:'Lyria 4 se suma a Música',s:'16 dic · edita por secciones'},
  {c:'--g',i:'bot',t:'Skydive y Gemini en Mac entran en Agentes',s:'14 y 16 dic · control por voz y uso del escritorio'},
@@ -471,9 +472,26 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  unite:['Unite AI · 16 dic','https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/'],
  aien:['AI eNews · 17 dic','https://aienews.org/digest/2026-12-17/'],
  bloom:['Bloomberg · 17 dic','https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate'],
+ n18:['The Neuron · 18 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/'],
+ aien18:['AI eNews · 18 dic','https://aienews.org/digest/2026-12-18/'],
+ kta:['Kill The AI · 18 dic','https://killtheai.com/news/top-10-ai-news-today-december-18-2026/'],
+ tcmis:['TechCrunch · 17 dic','https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/'],
+ tldrmis:['AI TL;DR · 17 dic','https://ai-tldr.dev/releases/mistral-5-flash-nano-preview/'],
+ qw:['Changelog de Claude · 17 dic','https://claude.com/changelog/dictate-with-quick-write'],
+ conj:['SiliconANGLE · 17 dic','https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/'],
+ pplx:['Blog de Perplexity · 17 dic','https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering'],
+ tclov:['TechCrunch · 17 dic','https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/'],
+ tctml:['TechCrunch · 17 dic','https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/'],
  beri:['Beri · 16 dic','https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist']};
 
 const NEWS = [
+ {d:'2026-12-17',g:'Modelo',h:1,t:'Mistral presenta Mistral 5 Flash y Nano, abiertos y hechos con NVIDIA',y:'Modelos europeos de pesos abiertos que podés correr en tus propios servidores.',x:'Son versiones preliminares con un millón de tokens de contexto y entrada de texto e imagen. Flash tiene 422.000 millones de parámetros (24.000 millones activos) y Nano, 95.000 millones (7.000 millones activos); Nano entra en una sola GPU H100. Los pesos están en Hugging Face, con una licencia que pide acuerdo aparte a empresas de más de USD 1.000 millones de facturación.',s:['tldrmis','tcmis','n18']},
+ {d:'2026-12-17',g:'Herramienta',h:1,t:'Claude Quick Write: dictale a Claude en cualquier app',y:'Hablás y el texto aparece donde esté el cursor, ya prolijo.',x:'Beta en Claude Desktop para Mac, Windows y Linux, en los planes Free, Pro, Max y Ultra. Se activa en Configuración, en “Dictate anywhere”, y se usa manteniendo apretada la tecla Command o Ctrl derecha. El dictado ahora funciona en 60 idiomas y el modo de voz, en 50.',s:['qw','kta','n18']},
+ {d:'2026-12-17',g:'Herramienta',h:1,t:'Perplexity lanza Perplexity for Engineering, su agente de código',y:'Podés cambiar de modelo en medio de una tarea sin perder el contexto.',x:'Usa modelos de distintas empresas, como Claude Opus 5.5 y Gemini 4, y corre tareas en tu compu o en servidores remotos; sus “Teammates” siguen trabajando aunque cierres la laptop. Está en la app de Mac y en la línea de comandos, para los planes Pro y Max.',s:['pplx','n18']},
+ {d:'2026-12-17',g:'Herramienta',h:0,t:'Lovable ya arma apps nativas para iPhone y Android',y:'De una descripción a una app publicada en las tiendas, sin programar.',x:'Disponible en todos los planes. Genera la app con Expo y React Native, con su backend, y te guía con certificados, fichas de la tienda y la revisión. Hasta fin de año, la primera app móvil es gratis (hasta 20 créditos, una vez por cuenta).',s:['tclov','kta']},
+ {d:'2026-12-17',g:'Agentes',h:0,t:'Anthropic publica Claude Conjectures y ofrece hasta USD 100 millones',y:'Ideas de biología generadas por agentes de Claude, para que científicos las prueben.',x:'Es un catálogo abierto de 270 hipótesis que salieron de agentes de Claude trabajando con datos públicos de genómica. Cada proyecto aceptado recibe USD 120.000 y USD 100.000 en créditos de Claude. Ninguna hipótesis está confirmada todavía.',s:['conj','n18']},
+ {d:'2026-12-17',g:'Modelo',h:0,t:'Thinking Machines abre Inkling Interaction, IA que escucha mientras responde',y:'Un asistente de voz y video que decide solo cuándo hablar.',x:'Sigue tu voz, tu cámara o tu pantalla en tiempo real y puede pasarle tareas difíciles a otros agentes. Tiene unos 410.000 millones de parámetros. Hay una demo web gratis solo en EE.UU. (sesiones de seis minutos) y lista de espera para desarrolladores.',s:['tctml','aien18']},
+ {d:'2026-12-17',g:'Modelo',h:0,t:'Meta lanza Muse Realtime Voice para desarrolladores',y:'Agentes de voz en tiempo real a bajo costo.',x:'Más de 200 voces en 11 idiomas, a USD 0,02 por minuto más el costo de razonamiento.',s:['n18','aien18']},
  {d:'2026-12-17',g:'Regulación',h:0,t:'EE.UU. va a fondo con el contrabando de chips de NVIDIA',y:'El control de exportación de chips para IA se endurece.',x:'Ante el Comité Bancario del Senado, el secretario de Comercio Howard Lutnick dijo que Alice Huang, ex ejecutiva de Megaspeed, va a ser acusada formalmente “muy pronto”. El senador Mark Warner, además, va a investigar si el contrabando llegó a empresas ligadas a la matriz de Megaspeed.',s:['bloom','n17']},
  {d:'2026-12-16',g:'Modelo',h:1,t:'Meta lanza Muse Video 2 y Muse Image 2',y:'Un nuevo candidato fuerte para hacer video con IA, con sonido incluido.',x:'Muse Video 2 genera clips de 4 a 30 segundos en 720p con audio sincronizado, a USD 0,08 por segundo, y puede continuar una escena desde el último cuadro. Artificial Analysis lo ubica primero en cinco de sus seis rankings de video. Muse Image 2 mejora el realismo y el texto, a USD 0,01 por imagen. Los dos están en la app Muse y en la API.',s:['dec17','tcmeta']},
  {d:'2026-12-16',g:'Agentes',h:0,t:'Muse, el agente de Meta, llega a sus anteojos',y:'Un asistente que ve lo que ves y te ayuda, por ejemplo, a comprarlo.',x:'Beta en Estados Unidos para Ray-Ban Meta, Oakley Meta y Meta Glasses. Hay que elegir entre Muse y Meta AI (uno a la vez), tiene un cupo semanal gratis y todavía no hace llamadas, mensajes ni navegación.',s:['engad','n17']},
