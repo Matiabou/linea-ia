@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">19 dic 2026 · 08:40 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">20 dic 2026 · 08:40 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-19';
+const EDITION = '2026-12-20';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -436,11 +436,12 @@ const CATS = [
   tip:'Diseñá primero, después pasale el diseño a un agente de código.'},
  {id:'g',n:'Agentes y automatización',q:'Que la IA haga tareas sola',c:'--g',i:'bot',
   top:{n:'Gemini Agent',by:'Google',w:'Hace tareas dentro de la conversación y ahora deja elegir modelo, incluso Claude.'},
-  alts:[{n:'Skydive',by:'OpenAI',w:'Controlás la Mac hablando. ChatGPT Plus en adelante.',nw:'14 dic'},{n:'Hermes Agent 1.0',by:'Nous Research',w:'Agente abierto (MIT) que mejora con el uso.'},{n:'Zapier',by:'Zapier',w:'Conecta tus apps con pasos de IA, sin código.'}],
+  alts:[{n:'Skydive',by:'OpenAI',w:'Controlás la Mac o la PC con Windows hablando. ChatGPT Plus en adelante.',nw:'18 dic'},{n:'Hermes Agent 1.0',by:'Nous Research',w:'Agente abierto (MIT) que mejora con el uso.'},{n:'Zapier',by:'Zapier',w:'Conecta tus apps con pasos de IA, sin código.'}],
   tip:'Dale a cada agente solo los permisos que necesita y aprobá a mano las acciones sensibles.'}
 ];
 
 const CHANGES = [
+ {c:'--g',i:'bot',t:'Skydive llega a Windows',s:'18 dic · control por voz, también en la PC'},
  {c:'--u',i:'pen-tool',t:'Lovable ahora hace apps nativas para celular',s:'17 dic · iOS y Android, en todos los planes'},
  {c:'--v',i:'clapperboard',t:'Muse Video 2 de Meta se suma a Video',s:'16 dic · clips de 30 s con sonido'},
  {c:'--m',i:'music',t:'Lyria 4 se suma a Música',s:'16 dic · edita por secciones'},
@@ -482,9 +483,26 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  pplx:['Blog de Perplexity · 17 dic','https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering'],
  tclov:['TechCrunch · 17 dic','https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/'],
  tctml:['TechCrunch · 17 dic','https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/'],
+ ahh:['Android Headlines · 18 dic','https://www.androidheadlines.com/2026/12/google-launches-gemini-helium-replaces-hydrogen.html'],
+ aien19:['AI eNews · 19 dic','https://aienews.org/digest/2026-12-19/'],
+ aiinfo:['ai.info · 19 dic','https://ai.info/daily/2026-12-19'],
+ rio:['Rio Rundown · 19 dic','https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and'],
+ gptlive:['Blog de OpenAI · 18 dic','https://openai.com/index/introducing-gpt-live-1-2/'],
+ tfsky:['TechFlow · 18 dic','https://www.techflowpost.com/en-US/newsletter/150451/openai-skydive-windows-bbbb4a7e4f9b766051ef'],
+ tcglim:['TestingCatalog · 18 dic','https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/'],
+ unnanda:['Unite AI · 18 dic','https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/'],
+ tnwms:['The Next Web · 18 dic','https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities'],
+ axmeta:['Axios · 19 dic','https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy'],
  beri:['Beri · 16 dic','https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist']};
 
 const NEWS = [
+ {d:'2026-12-18',g:'Modelo',h:1,t:'Google lanza Gemini Helium y reemplaza a Hydrogen',y:'Un Gemini más rápido y barato de usar, al mismo precio.',x:'Cuesta lo mismo que Hydrogen en la API: USD 1,50 de entrada y 7,50 de salida por millón de tokens, con un millón de tokens de contexto. Según Google, llega al mismo puntaje que Hydrogen con más de 40% menos tokens de salida y baja entre 20 y 30% el costo en tareas de código. Reemplaza a Hydrogen en la app de Gemini para AI Pro y Ultra, es el modelo por defecto del agente y llega a la API, AI Studio y Antigravity.',s:['ahh','aien19','aiinfo']},
+ {d:'2026-12-18',g:'Modelo',h:1,t:'ChatGPT estrena GPT-Live-1.2: voz que además ve por la cámara',y:'Le mostrás algo con el celular o le compartís la pantalla y te guía mientras hablan.',x:'Escucha, habla y ve al mismo tiempo, decide cuándo hablar y le puede pasar el razonamiento difícil a los modelos grandes de OpenAI. Es la voz por defecto para Plus, Pro, Business y Enterprise; el video en vivo y compartir pantalla están en iOS y Android. Los planes Free y Go usan la versión GPT-Live-1.2 Quip. También está en la API.',s:['gptlive','aiinfo']},
+ {d:'2026-12-18',g:'Agentes',h:1,t:'Skydive, el agente de voz de OpenAI, llega a Windows',y:'Ya podés manejar tu PC hablándole a ChatGPT, no solo la Mac.',x:'Funciona en la app de escritorio de ChatGPT con Windows 10 (versión 2004 o posterior) y Windows 11: mira la pantalla en tiempo real y actúa según lo que le decís. Los usuarios de Plus y Business Standard tienen una hora gratis por semana hasta el 2 de enero.',s:['tfsky','rio','aien19']},
+ {d:'2026-12-18',g:'Modelo',h:0,t:'Meta libera Muse Glimmer 1.5, un agente de código que corre en tu GPU',y:'Un modelo abierto para programar con agentes en tu propia compu.',x:'Tiene 30.000 millones de parámetros, licencia Apache 2.0 y acepta texto, imagen y video. Con la versión INT4 entra en una placa de 24 GB, como una RTX 4090. En DeepSWE 1.1 saca 74,1 puntos, contra 4,4 de la versión 1.0. Los pesos están en Hugging Face y en el portal de Meta.',s:['tcglim','rio']},
+ {d:'2026-12-18',g:'Seguridad',h:0,t:'Neel Nanda deja Google DeepMind y pide frenar el ritmo de la IA',y:'Una voz clave en seguridad avisa que las herramientas de control se quedan atrás.',x:'Lideró tres años el equipo de interpretabilidad de DeepMind. Calcula que leer el razonamiento de los modelos sirve como control de seguridad por apenas entre 6 y 12 meses más, y pide a los gobiernos que aseguren un ritmo seguro. Se va a METR, una organización independiente que evalúa modelos.',s:['unnanda','aien19']},
+ {d:'2026-12-18',g:'Regulación',h:0,t:'EE.UU. suma 47 empresas a su lista negra por desviar chips de IA',y:'Más trabas para que los chips avanzados lleguen a China por terceros países.',x:'Entre ellas está la filial de Megaspeed en Indonesia y nubes como Aolani Cloud, ZData y Novagate. Hay firmas de 12 destinos, sobre todo Singapur, Taiwán y Malasia. Rige desde el 18 de diciembre y las licencias para venderles se van a negar por defecto.',s:['tnwms','aiinfo']},
+ {d:'2026-12-18',g:'Negocio',h:0,t:'Meta va a usar tus charlas con Muse para personalizar Facebook e Instagram',y:'Si usás Muse, revisá la opción “Interests” en la configuración.',x:'Muse comparte un resumen de tus intereses y preferencias de compra con Facebook e Instagram. Viene activado por defecto solo para usuarios nuevos de Muse que ya tienen perfil, excluye temas sensibles y no se usa para anuncios antes del 31 de marzo.',s:['axmeta','rio']},
  {d:'2026-12-17',g:'Modelo',h:1,t:'Mistral presenta Mistral 5 Flash y Nano, abiertos y hechos con NVIDIA',y:'Modelos europeos de pesos abiertos que podés correr en tus propios servidores.',x:'Son versiones preliminares con un millón de tokens de contexto y entrada de texto e imagen. Flash tiene 422.000 millones de parámetros (24.000 millones activos) y Nano, 95.000 millones (7.000 millones activos); Nano entra en una sola GPU H100. Los pesos están en Hugging Face, con una licencia que pide acuerdo aparte a empresas de más de USD 1.000 millones de facturación.',s:['tldrmis','tcmis','n18']},
  {d:'2026-12-17',g:'Herramienta',h:1,t:'Claude Quick Write: dictale a Claude en cualquier app',y:'Hablás y el texto aparece donde esté el cursor, ya prolijo.',x:'Beta en Claude Desktop para Mac, Windows y Linux, en los planes Free, Pro, Max y Ultra. Se activa en Configuración, en “Dictate anywhere”, y se usa manteniendo apretada la tecla Command o Ctrl derecha. El dictado ahora funciona en 60 idiomas y el modo de voz, en 50.',s:['qw','kta','n18']},
  {d:'2026-12-17',g:'Herramienta',h:1,t:'Perplexity lanza Perplexity for Engineering, su agente de código',y:'Podés cambiar de modelo en medio de una tarea sin perder el contexto.',x:'Usa modelos de distintas empresas, como Claude Opus 5.5 y Gemini 4, y corre tareas en tu compu o en servidores remotos; sus “Teammates” siguen trabajando aunque cierres la laptop. Está en la app de Mac y en la línea de comandos, para los planes Pro y Max.',s:['pplx','n18']},
