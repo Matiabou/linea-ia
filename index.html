@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">20 dic 2026 · 08:40 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">21 dic 2026 · 08:55 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-20';
+const EDITION = '2026-12-21';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -493,9 +493,25 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  unnanda:['Unite AI · 18 dic','https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/'],
  tnwms:['The Next Web · 18 dic','https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities'],
  axmeta:['Axios · 19 dic','https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy'],
- beri:['Beri · 16 dic','https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist']};
+ beri:['Beri · 16 dic','https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist'],
+ tnwpre:['The Next Web · 20 dic','https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus'],
+ dev21:['AI Daily Digest · 21 dic','https://dev.to/hiroki-ii-ai/ai-daily-digest-december-21-2026-anthropic-walls-off-pretraining-research-openai-claims-a-oll'],
+ weekly20:['AI Weekly · 20 dic','https://aiweekly.co/ai-news-today/edition/2026-12-20'],
+ decbsd:['The Decoder · 20 dic','https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/'],
+ aiinfo21:['ai.info · 21 dic','https://ai.info/daily/2026-12-21'],
+ tnwchip:['The Next Web · 20 dic','https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act'],
+ tnw2t:['The Next Web · 20 dic','https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman'],
+ aien20:['AI eNews · 20 dic','https://aienews.org/digest/2026-12-20/'],
+ tnwpan:['The Next Web · 20 dic','https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities']};
 
 const NEWS = [
+ {d:'2026-12-20',g:'Regulación',h:1,t:'El Senado de EE.UU. aprueba más controles a la exportación de chips de IA',y:'Si pasa en Diputados, va a ser más difícil que los chips avanzados lleguen a China.',x:'Se aprobó por consentimiento unánime el domingo 20 como paquete aparte (S.6088). Junta tres leyes: AI Overwatch Act (prohíbe vender los chips más potentes a países adversarios), Chip Security Act (verificación de ubicación de los chips vendidos afuera) y MATCH Act (frena la venta de máquinas para fabricar chips). La Cámara de Representantes vuelve el lunes 21 y necesita dos tercios para aprobarlo rápido.',s:['tnwchip','aiinfo21']},
+ {d:'2026-12-20',g:'Seguridad',h:0,t:'Nadella avisa que la IA abarata los ciberataques y Microsoft se apura',y:'Los parches críticos pueden tener minutos, no semanas, antes de que alguien los explote.',x:'El CEO de Microsoft publicó un ensayo en X: pide que los laboratorios den acceso temprano a los equipos de seguridad y que las nubes detecten ataques desde sus plataformas. Microsoft adelantó a fines de 2027 (antes era 2029) su meta de pasar a criptografía poscuántica, después de que laboratorios de punta dijeran que sus modelos encuentran ataques nuevos contra el cifrado actual.',s:['dev21','weekly20']},
+ {d:'2026-12-19',g:'Modelo',h:1,t:'OpenAI dice que un modelo interno probó parte de un Problema del Milenio',y:'Si se confirma, sería la IA resolviendo matemática de primer nivel. Todavía nadie la revisó.',x:'Publicó en GitHub una prueba de la parte de rango de la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio (premio de USD 1 millón), junto con una formalización en Lean. No tiene revisión de pares y nadie fuera de OpenAI verificó la matemática, aunque los chequeos de la versión en Lean pasaron en máquinas aisladas.',s:['decbsd','aiinfo21','dev21']},
+ {d:'2026-12-19',g:'Seguridad',h:0,t:'ServiceNow parcha una falla crítica en su plataforma de IA',y:'Si tu empresa usa ServiceNow, confirmá que el parche esté aplicado.',x:'La CVE-2026-138442 (gravedad 9,3) permite que un atacante sin login escape del sandbox de scripts y ejecute código. ServiceNow detectó explotación limitada antes de corregirla.',s:['weekly20','aiinfo21']},
+ {d:'2026-12-18',g:'Seguridad',h:1,t:'El próximo Claude Opus no va a ayudar con investigación de preentrenamiento',y:'Si usás Claude para investigar cómo entrenar modelos de lenguaje, esas tareas pasan a un modelo anterior.',x:'Lo anunció Sam McCandlish, cofundador de Anthropic. Bloquea pedidos sobre datos de preentrenamiento, tokenizadores, arquitecturas, optimizadores y escalado, en cualquier tamaño de modelo; se muestra un aviso y responde un Claude anterior (en la API, opcional). El resto del machine learning, como fraude o recomendaciones, no cambia. Hubo muchas críticas, entre ellas de Hugging Face.',s:['tnwpre','dev21','weekly20']},
+ {d:'2026-12-18',g:'Negocio',h:0,t:'Anthropic supera los USD 2 billones en bolsa y entra al Nasdaq 100',y:'Un mes después de salir a bolsa, ya es una de las empresas más valiosas del mundo.',x:'La acción subió 12,8% el viernes 18, a un récord de USD 155,07, 87% arriba del precio de salida de noviembre. Entra al Nasdaq 100 el lunes 21 antes de la apertura. Daniela Amodei pasó a ser la mujer hecha a sí misma más rica de EE.UU.',s:['tnw2t','aien20','dev21']},
+ {d:'2026-12-17',g:'Negocio',h:0,t:'Palo Alto Networks compra Clutch Security para vigilar agentes de IA',y:'Controlar qué claves y permisos usan los agentes se vuelve un negocio de seguridad.',x:'Clutch detecta los agentes que corren dentro de una empresa y las claves, tokens y cuentas que usan. Se va a sumar a Prisma AIRS. El precio no se confirmó; se habla de unos USD 500 millones. El cierre se espera para el tercer trimestre fiscal de 2027 de Palo Alto.',s:['tnwpan','aiinfo21']},
  {d:'2026-12-18',g:'Modelo',h:1,t:'Google lanza Gemini Helium y reemplaza a Hydrogen',y:'Un Gemini más rápido y barato de usar, al mismo precio.',x:'Cuesta lo mismo que Hydrogen en la API: USD 1,50 de entrada y 7,50 de salida por millón de tokens, con un millón de tokens de contexto. Según Google, llega al mismo puntaje que Hydrogen con más de 40% menos tokens de salida y baja entre 20 y 30% el costo en tareas de código. Reemplaza a Hydrogen en la app de Gemini para AI Pro y Ultra, es el modelo por defecto del agente y llega a la API, AI Studio y Antigravity.',s:['ahh','aien19','aiinfo']},
  {d:'2026-12-18',g:'Modelo',h:1,t:'ChatGPT estrena GPT-Live-1.2: voz que además ve por la cámara',y:'Le mostrás algo con el celular o le compartís la pantalla y te guía mientras hablan.',x:'Escucha, habla y ve al mismo tiempo, decide cuándo hablar y le puede pasar el razonamiento difícil a los modelos grandes de OpenAI. Es la voz por defecto para Plus, Pro, Business y Enterprise; el video en vivo y compartir pantalla están en iOS y Android. Los planes Free y Go usan la versión GPT-Live-1.2 Quip. También está en la API.',s:['gptlive','aiinfo']},
  {d:'2026-12-18',g:'Agentes',h:1,t:'Skydive, el agente de voz de OpenAI, llega a Windows',y:'Ya podés manejar tu PC hablándole a ChatGPT, no solo la Mac.',x:'Funciona en la app de escritorio de ChatGPT con Windows 10 (versión 2004 o posterior) y Windows 11: mira la pantalla en tiempo real y actúa según lo que le decís. Los usuarios de Plus y Business Standard tienen una hora gratis por semana hasta el 2 de enero.',s:['tfsky','rio','aien19']},
