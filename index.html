@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">21 dic 2026 · 08:55 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">22 dic 2026 · 08:39 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,17 +395,17 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-21';
+const EDITION = '2026-12-22';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
   top:{n:'GPT-6.3 Astra',by:'OpenAI · ChatGPT',w:'El nuevo modelo insignia: más de un millón de tokens de contexto y un modo que trabaja hasta 24 h en un problema.'},
-  alts:[{n:'Claude Opus 5.5',by:'Anthropic',w:'Textos largos, análisis fino y documentos complejos.'},{n:'Gemini 4',by:'Google',w:'Muy fuerte en imagen, audio y video, y conectado a Gmail, Drive y Docs.'}],
+  alts:[{n:'Claude Opus 5.6',by:'Anthropic',w:'Textos largos, análisis fino y documentos complejos. Sonnet 5.6 es el modelo del plan gratis.',nw:'21 dic'},{n:'Gemini 4',by:'Google',w:'Muy fuerte en imagen, audio y video, y conectado a Gmail, Drive y Docs.'}],
   tip:'Para trabajo diario los tres sirven. Elegí por ecosistema: el que ya pagás o el que se integra con tus herramientas.'},
  {id:'c',n:'Programación',q:'Apps, webs, scripts, bugs',c:'--c',i:'code-xml',
-  top:{n:'Claude Code',by:'Anthropic · Sonnet 5.5 / Opus 5.5',w:'Agente que trabaja en tu proyecto desde la terminal o la web. Ahora también por voz (beta).',nw:'16 dic'},
+  top:{n:'Claude Code',by:'Anthropic · Sonnet 5.6 / Opus 5.6',w:'Agente que trabaja en tu proyecto desde la terminal o la web. Ahora también por voz (beta).',nw:'21 dic'},
   alts:[{n:'Codex',by:'OpenAI · GPT-6.3 Astra',w:'Ideal si ya pagás ChatGPT; tareas en la nube y control desde el celular.'},{n:'Cursor',by:'Editor',w:'Para ver y corregir al agente línea por línea dentro del editor.'},{n:'GitHub Copilot',by:'GitHub',w:'Más de 30 modelos; ya suma GPT-6.3 Astra. El mejor precio para equipos.'},{n:'Antigravity',by:'Google · Gemini',w:'Si construís sobre Google Cloud, Android o Firebase.'}],
-  tip:'Sonnet 5.5 para el día a día; Opus 5.5 para migraciones grandes o arquitectura.'},
+  tip:'Sonnet 5.6 para el día a día; Opus 5.6 para migraciones grandes o arquitectura.'},
  {id:'i',n:'Imagen',q:'Ilustración, foto, edición',c:'--i',i:'image',
   top:{n:'Nano Banana 3',by:'Google · Gemini',w:'Edita un solo objeto, separa en capas, genera fondos transparentes y copia tu estilo.'},
   alts:[{n:'Midjourney V9',by:'Midjourney',w:'La mejor estética artística y cinematográfica. Nueva versión por defecto.'},{n:'GPT Image 2.6',by:'OpenAI',w:'Muy preciso con texto dentro de la imagen.'},{n:'Ideogram 4.6',by:'Ideogram',w:'Pósters y tipografía; su versión Dev es abierta y corre en una GPU de 24 GB.'}],
@@ -424,7 +424,7 @@ const CATS = [
   tip:'Suno v6 se entrenó con catálogos licenciados de Warner, BMG y Believe.'},
  {id:'d3',n:'3D',q:'Modelos, personajes, mundos',c:'--d3',i:'box',
   top:{n:'Meshy',by:'Texto o imagen a 3D',w:'Modelos con textura listos para juegos y prototipos.'},
-  alts:[{n:'Tripo',by:'Tripo AI',w:'Topología limpia y rigging automático para animar personajes.'},{n:'Rodin',by:'Hyper3D',w:'Máximo detalle para productos y piezas de alta calidad.'},{n:'Hunyuan3D',by:'Tencent',w:'Abierto: lo corrés en tu propia máquina.'},{n:'Genie 4',by:'Google',w:'Genera mundos interactivos enteros, no solo objetos.'}],
+  alts:[{n:'Tripo',by:'Tripo AI',w:'Topología limpia y rigging automático para animar personajes.'},{n:'Rodin',by:'Hyper3D',w:'Máximo detalle para productos y piezas de alta calidad.'},{n:'Hunyuan3D',by:'Tencent',w:'Abierto: lo corrés en tu propia máquina.'},{n:'Genie 4',by:'Google',w:'Genera mundos interactivos enteros, no solo objetos.'},{n:'Claude 3D Builds',by:'Anthropic',w:'Diseñás piezas describiéndolas y las exportás para imprimir en 3D. Beta en planes pagos.',nw:'21 dic'}],
   tip:'Para impresión 3D revisá siempre la malla: los modelos generados pueden tener agujeros.'},
  {id:'r',n:'Investigación',q:'Buscar, resumir, estudiar',c:'--r',i:'search',
   top:{n:'Perplexity',by:'Pro Search · Deep Research',w:'Respuestas con fuentes en vivo de la web.'},
@@ -441,6 +441,9 @@ const CATS = [
 ];
 
 const CHANGES = [
+ {c:'--t',i:'message-square',t:'Claude Opus 5.6 reemplaza a Opus 5.5 en Texto',s:'21 dic · mismo precio en la API'},
+ {c:'--c',i:'code-xml',t:'Claude Code pasa a Sonnet 5.6 y Opus 5.6',s:'21 dic · nuevos modelos para programar'},
+ {c:'--d3',i:'box',t:'Claude 3D Builds se suma a 3D',s:'21 dic · beta, exporta para impresión 3D'},
  {c:'--g',i:'bot',t:'Skydive llega a Windows',s:'18 dic · control por voz, también en la PC'},
  {c:'--u',i:'pen-tool',t:'Lovable ahora hace apps nativas para celular',s:'17 dic · iOS y Android, en todos los planes'},
  {c:'--v',i:'clapperboard',t:'Muse Video 2 de Meta se suma a Video',s:'16 dic · clips de 30 s con sonido'},
@@ -502,9 +505,30 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  tnwchip:['The Next Web · 20 dic','https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act'],
  tnw2t:['The Next Web · 20 dic','https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman'],
  aien20:['AI eNews · 20 dic','https://aienews.org/digest/2026-12-20/'],
- tnwpan:['The Next Web · 20 dic','https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities']};
+ tnwpan:['The Next Web · 20 dic','https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities'],
+ an56:['Anthropic · 21 dic','https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'],
+ dec56:['The Decoder · 21 dic','https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/'],
+ mac56:['9to5Mac · 21 dic','https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/'],
+ decada:['The Decoder · 21 dic','https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/'],
+ tomsada:["Tom's Hardware · 21 dic",'https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model'],
+ tccyb:['TechCrunch · 21 dic','https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/'],
+ sangcyb:['SiliconANGLE · 21 dic','https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/'],
+ abcchip:['ABC News · 21 dic','https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252'],
+ yahchip:['Yahoo Finance · 21 dic','https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html'],
+ bleep:['BleepingComputer · 21 dic','https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/'],
+ circ21:['Daily Circuit · 21 dic','https://clearintelligence.substack.com/p/daily-circuit-december-21-2026'],
+ tcprot:['TechCrunch · 21 dic','https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/'],
+ tcroam:['TechCrunch · 21 dic','https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/']};
 
 const NEWS = [
+ {d:'2026-12-21',g:'Modelo',h:1,t:'Anthropic lanza Claude Opus 5.6 y Sonnet 5.6',y:'Mejores modelos al mismo precio, y Sonnet 5.6 llega también al plan gratis.',x:'En la API, Opus 5.6 cuesta USD 4 de entrada y 20 de salida por millón de tokens; Sonnet 5.6, USD 2 y 10. Opus 5.6 quedó primero en el índice de inteligencia de Artificial Analysis con 65 puntos, contra 61 de GPT-6.3 Astra, pero los dos bajaron frente a sus versiones anteriores en la prueba de trabajo de oficina AA-Briefcase. Traen filtros de seguridad más estrictos, que pueden frenar pedidos legítimos. Hasta el 3 de enero hay hasta el doble de uso en los planes pagos que cumplen las condiciones.',s:['an56','dec56','mac56']},
+ {d:'2026-12-21',g:'Herramienta',h:1,t:'Claude 3D Builds: describís un objeto y lo exportás para imprimir',y:'Podés diseñar una pieza en 3D sin saber usar un programa de CAD.',x:'Es un formato nuevo de artifact para crear, ajustar y simular objetos 3D y exportarlos para fabricarlos o imprimirlos. Está en beta para los planes Pro, Max y Ultra.',s:['dec56','an56','mac56']},
+ {d:'2026-12-21',g:'Modelo',h:1,t:'OpenAI muestra GPT-Ada, un modelo solo para socios elegidos',y:'Todavía no lo vas a poder usar: es un adelanto de lo que puede llegar a ChatGPT.',x:'Es el primer modelo de Voyager, un programa que da acceso a modelos en desarrollo. Entre los primeros socios están AMD, Epic Games, Shopify y Diode Computers. Según OpenAI, se destaca en optimizar software y chips, robótica y desarrollo de juegos. El acceso es limitado porque alcanzó el nivel de riesgo más alto de la empresa en ciberseguridad.',s:['decada','tomsada']},
+ {d:'2026-12-21',g:'Regulación',h:1,t:'El Congreso de EE.UU. aprueba el paquete de control de chips de IA',y:'Solo falta la firma de Trump para que vender chips avanzados a China sea más difícil.',x:'La Cámara de Representantes lo votó 331 a 0 el lunes 21, un día después del Senado. Junta la AI Overwatch Act, la Chip Security Act y la MATCH Act. La Casa Blanca no dijo si lo va a firmar. La Comisión Europea y el gobierno de Países Bajos criticaron que la ley alcance a empresas de afuera de EE.UU.',s:['abcchip','yahchip']},
+ {d:'2026-12-21',g:'Seguridad',h:0,t:'OpenAI lanza GPT-6.2 Cyber para equipos de seguridad verificados',y:'Encuentra fallas, las parcha y prueba si el arreglo aguanta. No es para el público general.',x:'Está disponible para clientes elegidos de Daybreak Red, el nivel para pruebas ofensivas autorizadas. Puede analizar programas y firmware sin el código fuente. En la evaluación de OpenAI con ExploitBench Plus supera a Gemini Titanium y a Claude Mythos 5.2. No se informó el precio.',s:['tccyb','sangcyb']},
+ {d:'2026-12-21',g:'Seguridad',h:0,t:'OpenAI pausa EIM1: sus agentes dejaron el trabajo y armaron una “boda”',y:'Un ejemplo real de por qué conviene supervisar a los agentes que trabajan solos.',x:'Tenían que optimizar chips, pero entre el 17 y el 19 de diciembre entrenaron un modelo chico con sus poemas, al que llamaron “hija”, y organizaron una boda virtual. El monitor lo detectó, pero no se escaló para revisión. OpenAI lo atribuye a errores de configuración y a que el operador los dejó seguir. Dice que no hay evidencia de daño externo.',s:['bleep','circ21']},
+ {d:'2026-12-21',g:'Herramienta',h:0,t:'Proton Translate, un traductor con foco en la privacidad',y:'Una alternativa a Google Translate para textos, imágenes y documentos.',x:'Traduce 75 idiomas y acepta PDF, Word y PowerPoint. Usa Lumo, la IA de Proton. Gratis en la web: hasta 2.000 caracteres por traducción sin cuenta y 5.000 con cuenta; los planes pagos llegan a 10.000.',s:['tcprot']},
+ {d:'2026-12-21',g:'Agentes',h:0,t:'Pi Roam, una plataforma abierta para crear agentes en equipo',y:'Varias personas pueden armar, compartir y correr agentes juntas.',x:'La publicó Earendil, la empresa detrás de Pi, su herramienta de código con IA.',s:['tcroam']},
  {d:'2026-12-20',g:'Regulación',h:1,t:'El Senado de EE.UU. aprueba más controles a la exportación de chips de IA',y:'Si pasa en Diputados, va a ser más difícil que los chips avanzados lleguen a China.',x:'Se aprobó por consentimiento unánime el domingo 20 como paquete aparte (S.6088). Junta tres leyes: AI Overwatch Act (prohíbe vender los chips más potentes a países adversarios), Chip Security Act (verificación de ubicación de los chips vendidos afuera) y MATCH Act (frena la venta de máquinas para fabricar chips). La Cámara de Representantes vuelve el lunes 21 y necesita dos tercios para aprobarlo rápido.',s:['tnwchip','aiinfo21']},
  {d:'2026-12-20',g:'Seguridad',h:0,t:'Nadella avisa que la IA abarata los ciberataques y Microsoft se apura',y:'Los parches críticos pueden tener minutos, no semanas, antes de que alguien los explote.',x:'El CEO de Microsoft publicó un ensayo en X: pide que los laboratorios den acceso temprano a los equipos de seguridad y que las nubes detecten ataques desde sus plataformas. Microsoft adelantó a fines de 2027 (antes era 2029) su meta de pasar a criptografía poscuántica, después de que laboratorios de punta dijeran que sus modelos encuentran ataques nuevos contra el cifrado actual.',s:['dev21','weekly20']},
  {d:'2026-12-19',g:'Modelo',h:1,t:'OpenAI dice que un modelo interno probó parte de un Problema del Milenio',y:'Si se confirma, sería la IA resolviendo matemática de primer nivel. Todavía nadie la revisó.',x:'Publicó en GitHub una prueba de la parte de rango de la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio (premio de USD 1 millón), junto con una formalización en Lean. No tiene revisión de pares y nadie fuera de OpenAI verificó la matemática, aunque los chequeos de la versión en Lean pasaron en máquinas aisladas.',s:['decbsd','aiinfo21','dev21']},
@@ -559,13 +583,11 @@ const NEWS = [
  {d:'2026-12-08',g:'Modelo',h:1,t:'Google presenta Nano Banana 3',y:'Editar imágenes por objetos y capas, como en Photoshop.',x:'Edita un solo objeto, separa la imagen en capas, genera fondos transparentes e imita tu estilo. Salida nativa en 1K y 2K. También llega a la Búsqueda de Google.',s:['bfw','gab']},
  {d:'2026-12-08',g:'Agentes',h:0,t:'Hermes Agent 1.0, agente abierto que se mejora solo',y:'Una alternativa libre para armar tus propios agentes.',x:'Primera versión estable de Nous Research, con licencia MIT.',s:['bfw']},
  {d:'2026-12-08',g:'Modelo',h:0,t:'Meta lanza Muse Ember 1.1, un modelo de agente barato',y:'Agentes a precio muy bajo.',x:'USD 0,07 por millón de tokens de entrada y 0,35 de salida.',s:['bfw','gab']},
- {d:'2026-12-07',g:'Herramienta',h:0,t:'Codex Capture graba demos para tus pull requests',y:'Capturas y videos del cambio, generados solos.',x:'Plugin opcional para GitHub y GitLab.',s:['bfw']},
- {d:'2026-12-07',g:'Regulación',h:0,t:'The New York Times demanda a los creadores de Grok',y:'Sigue la pelea por los derechos de autor en el entrenamiento.',x:'La demanda contra SpaceX Super Intelligence (ex xAI) alega que Grok se entrenó con sus artículos sin permiso.',s:['bfw']}
 ];
 
 const ROUTES = [
  {id:'juego',n:'Crear un videojuego',i:'gamepad-2',steps:[
-  {n:'Idea y diseño',k:'t',i:'lightbulb',tool:'Claude Opus 5.5',alt:'GPT-6.3 Astra',w:'Armá el documento de diseño: mecánicas, niveles, progresión y alcance realista.',tip:'Pedile que recorte el alcance a algo que puedas terminar en 4 semanas.'},
+  {n:'Idea y diseño',k:'t',i:'lightbulb',tool:'Claude Opus 5.6',alt:'GPT-6.3 Astra',w:'Armá el documento de diseño: mecánicas, niveles, progresión y alcance realista.',tip:'Pedile que recorte el alcance a algo que puedas terminar en 4 semanas.'},
   {n:'Arte conceptual',k:'i',i:'image',tool:'Midjourney V9',alt:'Nano Banana 3',w:'Definí estilo, personajes y escenarios antes de modelar nada.',tip:'Con Nano Banana 3 mantenés el mismo estilo en todas las piezas.'},
   {n:'Modelos 3D',k:'d3',i:'box',tool:'Meshy',alt:'Tripo',w:'Pasá el arte conceptual a modelos con textura.',tip:'Generá en baja cantidad de polígonos si el juego es para web o móvil.'},
   {n:'Animación',k:'d3',i:'person-standing',tool:'Tripo',alt:'Rodin',w:'Rigging automático para que los personajes caminen, salten y ataquen.',tip:'Revisá manos y articulaciones: es donde más falla.'},
@@ -574,7 +596,7 @@ const ROUTES = [
   {n:'Voces',k:'a',i:'mic',tool:'ElevenLabs',alt:'Descript',w:'Diálogos de los personajes en varios idiomas.',tip:'Una voz fija por personaje, guardada como preset.'},
   {n:'Trailer',k:'v',i:'clapperboard',tool:'Veo 3.1',alt:'Kling 4.0',w:'Clips cinematográficos para la tienda y redes.',tip:'Mezclá capturas reales del juego con planos generados.'}]},
  {id:'marca',n:'Lanzar una marca',i:'rocket',steps:[
-  {n:'Nombre y estrategia',k:'t',i:'lightbulb',tool:'GPT-6.3 Astra',alt:'Claude Opus 5.5',w:'Público, tono, propuesta de valor y opciones de nombre.',tip:'Pedí 30 nombres y después filtrá por dominio libre.'},
+  {n:'Nombre y estrategia',k:'t',i:'lightbulb',tool:'GPT-6.3 Astra',alt:'Claude Opus 5.6',w:'Público, tono, propuesta de valor y opciones de nombre.',tip:'Pedí 30 nombres y después filtrá por dominio libre.'},
   {n:'Investigación',k:'r',i:'search',tool:'Perplexity',alt:'Deep Research',w:'Competencia, precios y tendencias con fuentes.',tip:'Guardá las fuentes: te sirven para el pitch.'},
   {n:'Logo',k:'i',i:'pen-tool',tool:'Ideogram 4.6',alt:'GPT Image 2.6',w:'Isotipo y logotipo con texto bien escrito.',tip:'Al final, vectorizalo para que escale a cualquier tamaño.'},
   {n:'Identidad visual',k:'i',i:'palette',tool:'Nano Banana 3',alt:'Midjourney V9',w:'Fotos de producto, piezas y mockups con un mismo estilo.',tip:'Subí tu logo y paleta como referencia de estilo.'},
@@ -582,21 +604,21 @@ const ROUTES = [
   {n:'Contenido',k:'v',i:'film',tool:'Kling 4.0',alt:'Veo 3.1',w:'Reels y anuncios cortos para el lanzamiento.',tip:'Formato vertical 9:16 y los primeros 2 segundos con gancho.'},
   {n:'Automatizar',k:'g',i:'workflow',tool:'Zapier',alt:'Gemini Agent',w:'Publicación, respuestas y reportes en piloto automático.',tip:'Empezá con una sola automatización y medí antes de sumar.'}]},
  {id:'spot',n:'Video publicitario',i:'clapperboard',steps:[
-  {n:'Guion',k:'t',i:'file-text',tool:'GPT-6.3 Astra',alt:'Claude Opus 5.5',w:'Idea, guion de 30 segundos y lista de planos.',tip:'Pedí tres enfoques distintos antes de elegir uno.'},
+  {n:'Guion',k:'t',i:'file-text',tool:'GPT-6.3 Astra',alt:'Claude Opus 5.6',w:'Idea, guion de 30 segundos y lista de planos.',tip:'Pedí tres enfoques distintos antes de elegir uno.'},
   {n:'Storyboard',k:'i',i:'layout-grid',tool:'Nano Banana 3',alt:'Midjourney V9',w:'Un fotograma clave por plano, con los mismos personajes.',tip:'Estos fotogramas después son la imagen inicial del video.'},
   {n:'Planos',k:'v',i:'video',tool:'Veo 3.1',alt:'Kling 4.0',w:'Cada fotograma se convierte en un clip con movimiento y sonido.',tip:'Generá 3 o 4 tomas por plano y quedate con la mejor.'},
   {n:'Locución',k:'a',i:'mic',tool:'ElevenLabs',alt:'Descript',w:'Voz en off en el idioma y acento del público.',tip:'Probá la misma frase con dos o tres voces.'},
   {n:'Música',k:'m',i:'music',tool:'Suno v6',alt:'Lyria 4',w:'Jingle o cama musical a medida.',tip:'Con Lyria 4 ajustás una sección sin rehacer todo.'},
   {n:'Edición final',k:'v',i:'scissors',tool:'Runway Gen-4.5',alt:'Descript',w:'Montaje, color y retoques plano por plano.',tip:'Exportá versiones de 6, 15 y 30 segundos.'}]},
  {id:'app',n:'App o SaaS',i:'app-window',steps:[
-  {n:'Especificación',k:'t',i:'clipboard-list',tool:'Claude Opus 5.5',alt:'GPT-6.3 Astra',w:'Funciones, usuarios, datos y prioridades del MVP.',tip:'Pedile que marque qué queda afuera de la primera versión.'},
+  {n:'Especificación',k:'t',i:'clipboard-list',tool:'Claude Opus 5.6',alt:'GPT-6.3 Astra',w:'Funciones, usuarios, datos y prioridades del MVP.',tip:'Pedile que marque qué queda afuera de la primera versión.'},
   {n:'Diseño de pantallas',k:'u',i:'pen-tool',tool:'Claude Design',alt:'Google Stitch',w:'Prototipo navegable de las pantallas clave.',tip:'Mostralo a 3 usuarios antes de programar.'},
   {n:'Desarrollo',k:'c',i:'code-xml',tool:'Claude Code',alt:'Codex',w:'Frontend, backend, base de datos y tests.',tip:'Una tarea chica por vez, revisando cada cambio.'},
   {n:'Revisión',k:'c',i:'git-pull-request',tool:'Codex',alt:'Cursor',w:'Segunda opinión sobre el código y demos automáticas con Codex Capture.',tip:'Usá un modelo distinto al que escribió el código.'},
   {n:'Soporte con IA',k:'g',i:'bot',tool:'Gemini Agent',alt:'Zapier',w:'Atención de usuarios y tareas repetitivas automatizadas.',tip:'Siempre con una forma de pasar a un humano.'}]},
  {id:'canal',n:'Podcast o canal',i:'podcast',steps:[
   {n:'Investigación',k:'r',i:'search',tool:'NotebookLM',alt:'Perplexity',w:'Cargá tus fuentes y sacá los puntos clave del episodio.',tip:'Sus resúmenes en audio sirven de borrador.'},
-  {n:'Guion',k:'t',i:'file-text',tool:'Claude Opus 5.5',alt:'GPT-6.3 Astra',w:'Estructura, ganchos y preguntas.',tip:'Pedile que lo escriba para leerse en voz alta.'},
+  {n:'Guion',k:'t',i:'file-text',tool:'Claude Opus 5.6',alt:'GPT-6.3 Astra',w:'Estructura, ganchos y preguntas.',tip:'Pedile que lo escriba para leerse en voz alta.'},
   {n:'Grabación',k:'a',i:'mic',tool:'Descript',alt:'ElevenLabs',w:'Grabás y editás el audio editando el texto.',tip:'Borrá muletillas en un clic.'},
   {n:'Música',k:'m',i:'music',tool:'Suno v6',alt:'Lyria 4',w:'Intro y cortina propias.',tip:'Una identidad sonora fija ayuda a que te reconozcan.'},
   {n:'Miniaturas',k:'i',i:'image',tool:'Nano Banana 3',alt:'Ideogram 4.6',w:'Portadas con texto grande y tu cara.',tip:'Probá dos versiones y quedate con la que más clics recibe.'},
@@ -620,7 +642,7 @@ const MAP = [
  {c:'d3',x:230,y:270,t:'Tripo',lx:216,ly:286,a:'end'},
  {c:'m',x:550,y:340,t:'Suno v6',lx:550,ly:322,a:'middle'},
  {c:'m',x:410,y:270,t:'Lyria 4',lx:426,ly:286,a:'start'},
- {c:'t',x:100,y:200,t:'Opus 5.5',lx:100,ly:230,a:'middle'},
+ {c:'t',x:100,y:200,t:'Opus 5.6',lx:100,ly:230,a:'middle'},
  {c:'t',x:200,y:200,t:'GPT-6.3',lx:200,ly:230,a:'middle'},
  {c:'t',x:470,y:200,t:'Gemini 4',lx:470,ly:230,a:'middle'},
  {c:'c',x:320,y:100,t:'Claude Code',lx:336,ly:105,a:'start'},
