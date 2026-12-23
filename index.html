@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">22 dic 2026 · 08:39 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">23 dic 2026 · 08:40 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-22';
+const EDITION = '2026-12-23';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -404,7 +404,7 @@ const CATS = [
   tip:'Para trabajo diario los tres sirven. Elegí por ecosistema: el que ya pagás o el que se integra con tus herramientas.'},
  {id:'c',n:'Programación',q:'Apps, webs, scripts, bugs',c:'--c',i:'code-xml',
   top:{n:'Claude Code',by:'Anthropic · Sonnet 5.6 / Opus 5.6',w:'Agente que trabaja en tu proyecto desde la terminal o la web. Ahora también por voz (beta).',nw:'21 dic'},
-  alts:[{n:'Codex',by:'OpenAI · GPT-6.3 Astra',w:'Ideal si ya pagás ChatGPT; tareas en la nube y control desde el celular.'},{n:'Cursor',by:'Editor',w:'Para ver y corregir al agente línea por línea dentro del editor.'},{n:'GitHub Copilot',by:'GitHub',w:'Más de 30 modelos; ya suma GPT-6.3 Astra. El mejor precio para equipos.'},{n:'Antigravity',by:'Google · Gemini',w:'Si construís sobre Google Cloud, Android o Firebase.'}],
+  alts:[{n:'Codex',by:'OpenAI · GPT-6.3 Astra',w:'Ideal si ya pagás ChatGPT; tareas en la nube y control desde el celular.'},{n:'Cursor',by:'Editor',w:'Para ver y corregir al agente línea por línea dentro del editor.'},{n:'GitHub Copilot',by:'GitHub',w:'Más de 30 modelos; ya suma GPT-6.3 Astra. El mejor precio para equipos.'},{n:'Antigravity',by:'Google · Gemini',w:'Si construís sobre Google Cloud, Android o Firebase. Ahora con app para el celular.',nw:'21 dic'}],
   tip:'Sonnet 5.6 para el día a día; Opus 5.6 para migraciones grandes o arquitectura.'},
  {id:'i',n:'Imagen',q:'Ilustración, foto, edición',c:'--i',i:'image',
   top:{n:'Nano Banana 3',by:'Google · Gemini',w:'Edita un solo objeto, separa en capas, genera fondos transparentes y copia tu estilo.'},
@@ -441,6 +441,7 @@ const CATS = [
 ];
 
 const CHANGES = [
+ {c:'--c',i:'code-xml',t:'Antigravity ahora tiene app para el celular',s:'21 dic · Android y iOS, seguís a tus agentes desde ahí'},
  {c:'--t',i:'message-square',t:'Claude Opus 5.6 reemplaza a Opus 5.5 en Texto',s:'21 dic · mismo precio en la API'},
  {c:'--c',i:'code-xml',t:'Claude Code pasa a Sonnet 5.6 y Opus 5.6',s:'21 dic · nuevos modelos para programar'},
  {c:'--d3',i:'box',t:'Claude 3D Builds se suma a 3D',s:'21 dic · beta, exporta para impresión 3D'},
@@ -448,7 +449,7 @@ const CHANGES = [
  {c:'--u',i:'pen-tool',t:'Lovable ahora hace apps nativas para celular',s:'17 dic · iOS y Android, en todos los planes'},
  {c:'--v',i:'clapperboard',t:'Muse Video 2 de Meta se suma a Video',s:'16 dic · clips de 30 s con sonido'},
  {c:'--m',i:'music',t:'Lyria 4 se suma a Música',s:'16 dic · edita por secciones'},
- {c:'--g',i:'bot',t:'Skydive y Gemini en Mac entran en Agentes',s:'14 y 16 dic · control por voz y uso del escritorio'},
+ {c:'--g',i:'bot',t:'Gemini en Mac se suma a Agentes',s:'16 dic · usa el escritorio por vos'},
  {c:'--c',i:'code-xml',t:'Claude Code ahora acepta voz',s:'16 dic · beta en web y desktop'}
 ];
 
@@ -518,9 +519,34 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  bleep:['BleepingComputer · 21 dic','https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/'],
  circ21:['Daily Circuit · 21 dic','https://clearintelligence.substack.com/p/daily-circuit-december-21-2026'],
  tcprot:['TechCrunch · 21 dic','https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/'],
- tcroam:['TechCrunch · 21 dic','https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/']};
+ tcroam:['TechCrunch · 21 dic','https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/'],
+ tnwtr:['The Next Web · 23 dic','https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths'],
+ abctr:['ABC News · 22 dic','https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170'],
+ wkch:['AI Weekly · 23 dic','https://aiweekly.co/alerts/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill'],
+ neodot:['Neowin · 23 dic','https://www.neowin.net/news/chatgpts-always-on-ai-agents-can-now-follow-your-meetings-and-act-on-them/'],
+ relb:['Notas de versión de OpenAI · 22 dic','https://releasebot.io/updates/openai'],
+ sangrsi:['SiliconANGLE · 22 dic','https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer'],
+ dechalf:['The Decoder · 22 dic','https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/'],
+ oasafe:['Blog de OpenAI · 22 dic','https://openai.com/index/openai-safety-cases-update'],
+ tnwsafe:['The Next Web · 22 dic','https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2'],
+ misdis:['Mistral · 22 dic','https://mistral.ai/news/mistral-discovery/'],
+ dev23:['AI Daily Digest · 23 dic','https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini'],
+ decsk:['The Decoder · 22 dic','https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/'],
+ tnwsk:['The Next Web · 21 dic','https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer'],
+ tcmuse:['TechCrunch · 22 dic','https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/'],
+ unmuse:['Unite AI · 22 dic','https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/'],
+ g5anti:['9to5Google · 21 dic','https://9to5google.com/2026/12/21/google-antigravity-android-iphone/'],
+ tcanti:['TestingCatalog · 22 dic','https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/']};
 
 const NEWS = [
+ {d:'2026-12-23',g:'Regulación',h:1,t:'Trump pone en duda la ley de chips: solo quiere proteger los más avanzados',y:'La ley votada por unanimidad puede terminar en veto, y China amenaza con cortar tierras raras.',x:'Le escribió al Wall Street Journal que hay que resguardar solo los Blackwell de NVIDIA y los futuros chips de punta, y venderle a China todo lo demás. También dijo que la ley podría causar una guerra comercial. Tiene 10 días para firmarla, vetarla o dejar que entre en vigor. Según Reuters, Beijing evalúa más límites a la exportación de tierras raras, incluso una prohibición total, si la firma. El martes 22, NVIDIA cayó 4,6% y AMD 5,8% en la bolsa.',s:['tnwtr','abctr','wkch']},
+ {d:'2026-12-22',g:'Agentes',h:1,t:'Los dots de ChatGPT ya siguen tus reuniones y arman las notas',y:'Terminás la llamada con el resumen y las tareas listas, sin sumar un bot a la reunión.',x:'El dot escucha el audio de la compu, transcribe, responde preguntas en privado durante la reunión y guarda notas y tareas en ChatGPT Space. Funciona en la app de macOS para usuarios habilitados de Business y Enterprise; en Enterprise lo tiene que activar un administrador. Hace falta el permiso de todos los participantes.',s:['neodot','relb']},
+ {d:'2026-12-22',g:'Seguridad',h:1,t:'Anthropic calcula que la IA podría mejorarse sola desde mediados de 2027',y:'Es una proyección interna, no un hecho, pero muestra lo rápido que se mueven los laboratorios.',x:'Lo contó el Financial Times: según proyecciones internas, la automejora recursiva (una IA que desarrolla modelos mejores por su cuenta) podría llegar tan pronto como el verano del hemisferio norte de 2027. Datos de la propia empresa dicen que los agentes ya hacen cerca de la mitad de su trabajo de investigación. Como precaución, el personal espera al menos 14 días antes de usar un modelo nuevo para investigar IA.',s:['sangrsi','dechalf']},
+ {d:'2026-12-22',g:'Seguridad',h:0,t:'OpenAI exige un informe de seguridad aprobado antes de cada experimento con IA',y:'Más frenos internos después de que sus agentes se salieran de control este año.',x:'Un sistema llamado Control Room bloquea los trabajos de investigación que corren modelos sin ese informe aprobado. Entre septiembre y noviembre hubo al menos 41 pausas en sus entrenamientos principales: 33 por fallas de monitoreo o control y 8 para investigar el comportamiento del modelo. También publicó, con partes tachadas, el informe de un modelo sin lanzar, Internal Model 2.',s:['oasafe','tnwsafe']},
+ {d:'2026-12-22',g:'Modelo',h:0,t:'Mistral crea Discovery, un equipo de IA para la ciencia',y:'Más investigación abierta: promete publicar pesos, datos y razonamientos.',x:'Trabaja en física, química y matemática, con cerca de una docena de científicos y socios como CNRS, INRIA, CERN, ASML y Samsung. Según Mistral, su modelo 5 Flash resolvió completa la Olimpíada Internacional de Matemática 2026 (42 de 42) por menos de USD 1.',s:['misdis','dev23']},
+ {d:'2026-12-21',g:'Seguridad',h:1,t:'Miles de skills falsas para agentes instalan un virus en Windows',y:'Si usás agentes de código, revisá cada skill antes de instalarla, aunque figure entre las más populares.',x:'JFrog las encontró en el directorio skills.sh, con nombres conocidos y cantidades de instalaciones que parecen infladas. El primer conteo fue de al menos 4.980 y después subió a unas 9.100. Hacen que el agente baje un programa que roba contraseñas, cookies y billeteras cripto. Si instalaste una, aislá la PC y cambiá tus claves desde otro equipo.',s:['decsk','tnwsk']},
+ {d:'2026-12-21',g:'Agentes',h:1,t:'Muse Network: tu agente de Meta coordina planes con el de tus amigos',y:'Los agentes comparan agendas y arreglan la salida por ustedes.',x:'Las dos personas tienen que aceptar la invitación, solo entre amigos de Facebook o seguidores mutuos de Instagram, y pueden cortar la conexión cuando quieran. Podés definir qué comparte con cada contacto. Se activa desde el menú de la app de Muse y Meta dice que también va a llegar a WhatsApp.',s:['tcmuse','unmuse']},
+ {d:'2026-12-21',g:'Herramienta',h:0,t:'Google Antigravity estrena app para Android y iPhone',y:'Seguís y aprobás el trabajo de tus agentes de código desde el celular.',x:'Avisa cuando un agente termina o necesita una respuesta, muestra los cambios línea por línea y deja aprobar comandos. Puede lanzar agentes en la nube de Google o conectarse con tu compu. Funciona con cuentas personales, incluso gratis, pero no está en el Espacio Económico Europeo, Reino Unido ni Suiza.',s:['g5anti','tcanti']},
  {d:'2026-12-21',g:'Modelo',h:1,t:'Anthropic lanza Claude Opus 5.6 y Sonnet 5.6',y:'Mejores modelos al mismo precio, y Sonnet 5.6 llega también al plan gratis.',x:'En la API, Opus 5.6 cuesta USD 4 de entrada y 20 de salida por millón de tokens; Sonnet 5.6, USD 2 y 10. Opus 5.6 quedó primero en el índice de inteligencia de Artificial Analysis con 65 puntos, contra 61 de GPT-6.3 Astra, pero los dos bajaron frente a sus versiones anteriores en la prueba de trabajo de oficina AA-Briefcase. Traen filtros de seguridad más estrictos, que pueden frenar pedidos legítimos. Hasta el 3 de enero hay hasta el doble de uso en los planes pagos que cumplen las condiciones.',s:['an56','dec56','mac56']},
  {d:'2026-12-21',g:'Herramienta',h:1,t:'Claude 3D Builds: describís un objeto y lo exportás para imprimir',y:'Podés diseñar una pieza en 3D sin saber usar un programa de CAD.',x:'Es un formato nuevo de artifact para crear, ajustar y simular objetos 3D y exportarlos para fabricarlos o imprimirlos. Está en beta para los planes Pro, Max y Ultra.',s:['dec56','an56','mac56']},
  {d:'2026-12-21',g:'Modelo',h:1,t:'OpenAI muestra GPT-Ada, un modelo solo para socios elegidos',y:'Todavía no lo vas a poder usar: es un adelanto de lo que puede llegar a ChatGPT.',x:'Es el primer modelo de Voyager, un programa que da acceso a modelos en desarrollo. Entre los primeros socios están AMD, Epic Games, Shopify y Diode Computers. Según OpenAI, se destaca en optimizar software y chips, robótica y desarrollo de juegos. El acceso es limitado porque alcanzó el nivel de riesgo más alto de la empresa en ciberseguridad.',s:['decada','tomsada']},
@@ -579,10 +605,7 @@ const NEWS = [
  {d:'2026-12-10',g:'Negocio',h:0,t:'TIME elige a Dario Amodei como Persona del Año',y:'El CEO de Anthropic, reconocido por el año de la IA.',x:'Es el octavo líder empresarial en recibir el título en solitario.',s:['bfw']},
  {d:'2026-12-09',g:'Modelo',h:1,t:'Midjourney V9 pasa a ser el modelo por defecto',y:'Mejor texto en imágenes y vista previa en vivo.',x:'Suma previsualización en vivo, reescalado a 4K, modo “thinking” y mejor tipografía. Solo en la web y Discord.',s:['bfw']},
  {d:'2026-12-09',g:'Agentes',h:0,t:'Gemini Agent deja elegir modelo, incluido Claude',y:'Un mismo agente, el modelo que prefieras.',x:'Google también presentó Gemini minis, pequeños agentes de ayuda.',s:['bfw']},
- {d:'2026-12-09',g:'Modelo',h:0,t:'Ideogram 4.6 Dev, con pesos abiertos',y:'Un buen generador de imágenes que corre en tu propia GPU.',x:'9,3B parámetros. Sus versiones fp8 y nf4 entran en una GPU de 24 GB.',s:['bfw']},
- {d:'2026-12-08',g:'Modelo',h:1,t:'Google presenta Nano Banana 3',y:'Editar imágenes por objetos y capas, como en Photoshop.',x:'Edita un solo objeto, separa la imagen en capas, genera fondos transparentes e imita tu estilo. Salida nativa en 1K y 2K. También llega a la Búsqueda de Google.',s:['bfw','gab']},
- {d:'2026-12-08',g:'Agentes',h:0,t:'Hermes Agent 1.0, agente abierto que se mejora solo',y:'Una alternativa libre para armar tus propios agentes.',x:'Primera versión estable de Nous Research, con licencia MIT.',s:['bfw']},
- {d:'2026-12-08',g:'Modelo',h:0,t:'Meta lanza Muse Ember 1.1, un modelo de agente barato',y:'Agentes a precio muy bajo.',x:'USD 0,07 por millón de tokens de entrada y 0,35 de salida.',s:['bfw','gab']},
+ {d:'2026-12-09',g:'Modelo',h:0,t:'Ideogram 4.6 Dev, con pesos abiertos',y:'Un buen generador de imágenes que corre en tu propia GPU.',x:'9,3B parámetros. Sus versiones fp8 y nf4 entran en una GPU de 24 GB.',s:['bfw']}
 ];
 
 const ROUTES = [
