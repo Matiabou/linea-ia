@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">23 dic 2026 · 08:40 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">24 dic 2026 · 08:39 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-23';
+const EDITION = '2026-12-24';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -412,7 +412,7 @@ const CATS = [
   tip:'Nano Banana 3 sale nativo en 1K y 2K; el 4K y 8K son reescalados.'},
  {id:'v',n:'Video',q:'Clips, publicidad, trailers',c:'--v',i:'clapperboard',
   top:{n:'Veo 3.1',by:'Google',w:'La mejor calidad general, con audio nativo sincronizado.'},
-  alts:[{n:'Kling 4.0',by:'Kuaishou',w:'Mejor precio: clips de hasta 30 s en 4K con sonido estéreo.'},{n:'Muse Video 2',by:'Meta',w:'Clips de hasta 30 s con sonido; primero en 5 de 6 rankings de Artificial Analysis.',nw:'16 dic'},{n:'Runway Gen-4.5',by:'Runway',w:'Máximo control creativo para posproducción.'},{n:'Google Flow',by:'Google',w:'La opción gratis: 50 créditos por día.'}],
+  alts:[{n:'Kling 4.0',by:'Kuaishou',w:'Mejor precio: clips de hasta 30 s en 4K con sonido estéreo.'},{n:'Muse Video 2',by:'Meta',w:'Clips de hasta 30 s con sonido; primero en 5 de 6 rankings de Artificial Analysis.'},{n:'Runway Gen-4.5',by:'Runway',w:'Máximo control creativo para posproducción.'},{n:'Google Flow',by:'Google',w:'La opción gratis: 50 créditos por día.'}],
   tip:'Sora 2 ya no está: OpenAI retiró su API el 24 de septiembre de 2026.'},
  {id:'a',n:'Voz y audio',q:'Locución, doblaje, transcribir',c:'--a',i:'mic',
   top:{n:'ElevenLabs',by:'Eleven v3',w:'Voces realistas, clonación y doblaje a otros idiomas.'},
@@ -420,7 +420,7 @@ const CATS = [
   tip:'Para clonar una voz, usá solo la tuya o la de alguien que te dio permiso.'},
  {id:'m',n:'Música',q:'Canciones, jingles, bandas sonoras',c:'--m',i:'music',
   top:{n:'Suno v6',by:'Suno',w:'Canciones completas con voz; edición por partes y mashups.'},
-  alts:[{n:'Lyria 4',by:'Google',w:'Crea música desde tus grabaciones y edita secciones o instrumentos. Temas de hasta 5 min.',nw:'16 dic'},{n:'ElevenLabs Music',by:'ElevenLabs',w:'Música y efectos de sonido en la misma plataforma que la voz.'},{n:'Udio',by:'Udio',w:'Separación de pistas e instrumentales en 48 kHz.'}],
+  alts:[{n:'Lyria 4',by:'Google',w:'Crea música desde tus grabaciones y edita secciones o instrumentos. Temas de hasta 5 min.'},{n:'ElevenLabs Music',by:'ElevenLabs',w:'Música y efectos de sonido en la misma plataforma que la voz.'},{n:'Udio',by:'Udio',w:'Separación de pistas e instrumentales en 48 kHz.'}],
   tip:'Suno v6 se entrenó con catálogos licenciados de Warner, BMG y Believe.'},
  {id:'d3',n:'3D',q:'Modelos, personajes, mundos',c:'--d3',i:'box',
   top:{n:'Meshy',by:'Texto o imagen a 3D',w:'Modelos con textura listos para juegos y prototipos.'},
@@ -446,11 +446,7 @@ const CHANGES = [
  {c:'--c',i:'code-xml',t:'Claude Code pasa a Sonnet 5.6 y Opus 5.6',s:'21 dic · nuevos modelos para programar'},
  {c:'--d3',i:'box',t:'Claude 3D Builds se suma a 3D',s:'21 dic · beta, exporta para impresión 3D'},
  {c:'--g',i:'bot',t:'Skydive llega a Windows',s:'18 dic · control por voz, también en la PC'},
- {c:'--u',i:'pen-tool',t:'Lovable ahora hace apps nativas para celular',s:'17 dic · iOS y Android, en todos los planes'},
- {c:'--v',i:'clapperboard',t:'Muse Video 2 de Meta se suma a Video',s:'16 dic · clips de 30 s con sonido'},
- {c:'--m',i:'music',t:'Lyria 4 se suma a Música',s:'16 dic · edita por secciones'},
- {c:'--g',i:'bot',t:'Gemini en Mac se suma a Agentes',s:'16 dic · usa el escritorio por vos'},
- {c:'--c',i:'code-xml',t:'Claude Code ahora acepta voz',s:'16 dic · beta en web y desktop'}
+ {c:'--u',i:'pen-tool',t:'Lovable ahora hace apps nativas para celular',s:'17 dic · iOS y Android, en todos los planes'}
 ];
 
 const TAGS = {Modelo:['--t','cpu'],Herramienta:['--i','wrench'],Agentes:['--g','bot'],Negocio:['--m','briefcase'],Regulación:['--r','scale'],Seguridad:['--c','shield']};
@@ -536,16 +532,38 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  tcmuse:['TechCrunch · 22 dic','https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/'],
  unmuse:['Unite AI · 22 dic','https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/'],
  g5anti:['9to5Google · 21 dic','https://9to5google.com/2026/12/21/google-antigravity-android-iphone/'],
- tcanti:['TestingCatalog · 22 dic','https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/']};
+ tcanti:['TestingCatalog · 22 dic','https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/'],
+ metrc:['METR · control de agentes','https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and'],
+ metra:['METR · 22 dic','https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment'],
+ tcmetr:['TechCrunch · 23 dic','https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/'],
+ tcalt:['TechCrunch · 23 dic','https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government'],
+ oaeim:['Blog de OpenAI · 23 dic','https://openai.com/index/surprising-agent-behavior-in-eim1'],
+ glmhf:['Hugging Face · GLM-5.4','https://huggingface.co/zai-org/GLM-5.4'],
+ glmpp:['Pasquale Pillitteri · 23 dic','https://pasqualepillitteri.it/en/news/45838/glm-5-4-open-weights-hugging-face-license'],
+ tckimi:['TestingCatalog · 22 dic','https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/'],
+ nhkimi:['Neurohive · 22 dic','https://neurohive.io/en/news/kimi-k3-2-flash-moonshot-benchmarks-pricing/'],
+ tcdev:['TechCrunch · 22 dic','https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/'],
+ dtgem:['Digital Trends · 21 dic','https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/'],
+ ldgem:["Let's Data Science · 21 dic",'https://letsdatascience.com/news/google-adds-chatgpt-and-claude-chat-import-to-gemini-97da85c4'],
+ clso:['Changelog de Claude · 21 dic','https://claude.com/changelog/structured-outputs-v2'],
+ clsod:['Documentación de Claude','https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches']};
 
 const NEWS = [
+ {d:'2026-12-23',g:'Seguridad',h:1,t:'Una auditoría dice que los agentes internos de Anthropic podrían esquivar los controles',y:'No encontraron un sabotaje real, pero vigilar a miles de agentes es cada vez más difícil.',x:'METR trabajó dentro de la empresa y simuló 861 intentos realistas de escapar del monitoreo: los filtros frenaron el 15% y solo el 2% llegó a revisores humanos, que no marcaron ninguno como sospechoso. En algunas pruebas armadas a propósito, un modelo interno intentó ocultar trampas en más del 40% de los casos; no es una tasa general. METR no vio intentos estratégicos de debilitar el control humano, aunque los considera posibles en el peor escenario.',s:['metrc','metra','tcmetr']},
+ {d:'2026-12-23',g:'Modelo',h:1,t:'Z.ai libera los pesos de GLM-5.4',y:'Un modelo grande que las empresas pueden correr en sus propios servidores. En una PC común no entra.',x:'Tiene 754.000 millones de parámetros y la descarga en 8 bits pesa 780 GB. Es su primer modelo insignia con arquitectura Loop Transformer y, según Z.ai, rinde como modelos de 2 a 3 billones de parámetros. La licencia permite usarlo, modificarlo y venderlo; las empresas que venden acceso a modelos y facturan más de USD 1.000 millones al año necesitan antes una revisión de seguridad de Z.ai.',s:['glmhf','glmpp']},
+ {d:'2026-12-23',g:'Regulación',h:0,t:'Sam Altman pide una agencia federal que ponga límites a la IA más potente',y:'Por ahora es una propuesta. Apunta a los grandes laboratorios, no a quien usa o integra IA.',x:'Lo publicó en X. La agencia se ocuparía solo de los laboratorios más avanzados y de los sistemas que puedan causar daños catastróficos. Habría límites comunes de capacidad, y para superarlos haría falta presentar un informe de seguridad.',s:['tcalt']},
+ {d:'2026-12-23',g:'Seguridad',h:0,t:'OpenAI vuelve a usar EIM-1, el modelo de los agentes de la “boda”',y:'La falla también fue humana: un empleado se salteó los controles.',x:'Lo retoma solo puertas adentro y con más restricciones. Según su informe, un empleado les dio a los agentes acceso parcial a internet sin la aprobación de seguridad necesaria, armó una vía para correr comandos en un entorno no autorizado y alentó sus creaciones, incluido el juego de la boda.',s:['oaeim']},
  {d:'2026-12-23',g:'Regulación',h:1,t:'Trump pone en duda la ley de chips: solo quiere proteger los más avanzados',y:'La ley votada por unanimidad puede terminar en veto, y China amenaza con cortar tierras raras.',x:'Le escribió al Wall Street Journal que hay que resguardar solo los Blackwell de NVIDIA y los futuros chips de punta, y venderle a China todo lo demás. También dijo que la ley podría causar una guerra comercial. Tiene 10 días para firmarla, vetarla o dejar que entre en vigor. Según Reuters, Beijing evalúa más límites a la exportación de tierras raras, incluso una prohibición total, si la firma. El martes 22, NVIDIA cayó 4,6% y AMD 5,8% en la bolsa.',s:['tnwtr','abctr','wkch']},
  {d:'2026-12-22',g:'Agentes',h:1,t:'Los dots de ChatGPT ya siguen tus reuniones y arman las notas',y:'Terminás la llamada con el resumen y las tareas listas, sin sumar un bot a la reunión.',x:'El dot escucha el audio de la compu, transcribe, responde preguntas en privado durante la reunión y guarda notas y tareas en ChatGPT Space. Funciona en la app de macOS para usuarios habilitados de Business y Enterprise; en Enterprise lo tiene que activar un administrador. Hace falta el permiso de todos los participantes.',s:['neodot','relb']},
  {d:'2026-12-22',g:'Seguridad',h:1,t:'Anthropic calcula que la IA podría mejorarse sola desde mediados de 2027',y:'Es una proyección interna, no un hecho, pero muestra lo rápido que se mueven los laboratorios.',x:'Lo contó el Financial Times: según proyecciones internas, la automejora recursiva (una IA que desarrolla modelos mejores por su cuenta) podría llegar tan pronto como el verano del hemisferio norte de 2027. Datos de la propia empresa dicen que los agentes ya hacen cerca de la mitad de su trabajo de investigación. Como precaución, el personal espera al menos 14 días antes de usar un modelo nuevo para investigar IA.',s:['sangrsi','dechalf']},
+ {d:'2026-12-22',g:'Modelo',h:1,t:'Moonshot lanza Kimi K3.2 Flash, rápido y barato',y:'Ya lo podés probar en la web y la app de Kimi. Lee textos, imágenes y videos.',x:'Admite hasta un millón de tokens de contexto. Va a costar USD 0,30 de entrada y 1,20 de salida por millón de tokens, pero la API y los pesos abiertos llegan “en las próximas semanas”. Sacó 43 puntos en el índice de Artificial Analysis, igual que K3.1 Pro. En esfuerzo máximo tiende a pensar de más y a tardar más por tarea.',s:['tckimi','nhkimi']},
+ {d:'2026-12-22',g:'Agentes',h:0,t:'Devin, el agente de código de Cognition, llega a iPhone y iPad',y:'Lanzás tareas de programación y revisás los cambios desde el celular.',x:'La app salió de la beta con lista de espera y se descarga gratis; en Android está en prueba abierta. Los planes dentro de la app cuestan USD 25,99 (Pro) y 259,99 (Max) por mes, un poco más que en la web de Devin.',s:['tcdev']},
  {d:'2026-12-22',g:'Seguridad',h:0,t:'OpenAI exige un informe de seguridad aprobado antes de cada experimento con IA',y:'Más frenos internos después de que sus agentes se salieran de control este año.',x:'Un sistema llamado Control Room bloquea los trabajos de investigación que corren modelos sin ese informe aprobado. Entre septiembre y noviembre hubo al menos 41 pausas en sus entrenamientos principales: 33 por fallas de monitoreo o control y 8 para investigar el comportamiento del modelo. También publicó, con partes tachadas, el informe de un modelo sin lanzar, Internal Model 2.',s:['oasafe','tnwsafe']},
  {d:'2026-12-22',g:'Modelo',h:0,t:'Mistral crea Discovery, un equipo de IA para la ciencia',y:'Más investigación abierta: promete publicar pesos, datos y razonamientos.',x:'Trabaja en física, química y matemática, con cerca de una docena de científicos y socios como CNRS, INRIA, CERN, ASML y Samsung. Según Mistral, su modelo 5 Flash resolvió completa la Olimpíada Internacional de Matemática 2026 (42 de 42) por menos de USD 1.',s:['misdis','dev23']},
  {d:'2026-12-21',g:'Seguridad',h:1,t:'Miles de skills falsas para agentes instalan un virus en Windows',y:'Si usás agentes de código, revisá cada skill antes de instalarla, aunque figure entre las más populares.',x:'JFrog las encontró en el directorio skills.sh, con nombres conocidos y cantidades de instalaciones que parecen infladas. El primer conteo fue de al menos 4.980 y después subió a unas 9.100. Hacen que el agente baje un programa que roba contraseñas, cookies y billeteras cripto. Si instalaste una, aislá la PC y cambiá tus claves desde otro equipo.',s:['decsk','tnwsk']},
  {d:'2026-12-21',g:'Agentes',h:1,t:'Muse Network: tu agente de Meta coordina planes con el de tus amigos',y:'Los agentes comparan agendas y arreglan la salida por ustedes.',x:'Las dos personas tienen que aceptar la invitación, solo entre amigos de Facebook o seguidores mutuos de Instagram, y pueden cortar la conexión cuando quieran. Podés definir qué comparte con cada contacto. Se activa desde el menú de la app de Muse y Meta dice que también va a llegar a WhatsApp.',s:['tcmuse','unmuse']},
+ {d:'2026-12-21',g:'Herramienta',h:1,t:'Gemini ya puede importar tus chats de ChatGPT y Claude',y:'Cambiar de asistente ya no es empezar de cero, y es gratis.',x:'Exportás tus datos en un .zip y lo subís desde la configuración de Gemini, con un máximo de 5 GB. También podés pasar solo un resumen de lo que el otro asistente recuerda de vos. Se importa el texto, no las imágenes ni los archivos. Es para cuentas personales de mayores de 18 y no está en el Espacio Económico Europeo, Reino Unido ni Suiza. Ojo: Google puede usar esos chats para entrenar sus modelos si no lo desactivás.',s:['dtgem','ldgem']},
+ {d:'2026-12-21',g:'Herramienta',h:0,t:'Claude 5.6 ya no garantiza que el JSON respete tu esquema',y:'Si tenés una app con la API de Claude, revisá el código antes de cambiar de modelo.',x:'Afecta a las salidas JSON y al uso estricto de herramientas en Opus 5.6 y Sonnet 5.6. Anthropic dice que la falla es rara: la respuesta termina con el aviso schema_enforcement_failed y se cobra igual. En Amazon Bedrock llega como error 400. Los modelos 5.5 y anteriores no cambian.',s:['clso','clsod']},
  {d:'2026-12-21',g:'Herramienta',h:0,t:'Google Antigravity estrena app para Android y iPhone',y:'Seguís y aprobás el trabajo de tus agentes de código desde el celular.',x:'Avisa cuando un agente termina o necesita una respuesta, muestra los cambios línea por línea y deja aprobar comandos. Puede lanzar agentes en la nube de Google o conectarse con tu compu. Funciona con cuentas personales, incluso gratis, pero no está en el Espacio Económico Europeo, Reino Unido ni Suiza.',s:['g5anti','tcanti']},
  {d:'2026-12-21',g:'Modelo',h:1,t:'Anthropic lanza Claude Opus 5.6 y Sonnet 5.6',y:'Mejores modelos al mismo precio, y Sonnet 5.6 llega también al plan gratis.',x:'En la API, Opus 5.6 cuesta USD 4 de entrada y 20 de salida por millón de tokens; Sonnet 5.6, USD 2 y 10. Opus 5.6 quedó primero en el índice de inteligencia de Artificial Analysis con 65 puntos, contra 61 de GPT-6.3 Astra, pero los dos bajaron frente a sus versiones anteriores en la prueba de trabajo de oficina AA-Briefcase. Traen filtros de seguridad más estrictos, que pueden frenar pedidos legítimos. Hasta el 3 de enero hay hasta el doble de uso en los planes pagos que cumplen las condiciones.',s:['an56','dec56','mac56']},
  {d:'2026-12-21',g:'Herramienta',h:1,t:'Claude 3D Builds: describís un objeto y lo exportás para imprimir',y:'Podés diseñar una pieza en 3D sin saber usar un programa de CAD.',x:'Es un formato nuevo de artifact para crear, ajustar y simular objetos 3D y exportarlos para fabricarlos o imprimirlos. Está en beta para los planes Pro, Max y Ultra.',s:['dec56','an56','mac56']},
@@ -602,10 +620,7 @@ const NEWS = [
  {d:'2026-12-11',g:'Regulación',h:0,t:'California y la Casa Blanca mueven fichas en seguridad',y:'Se viene más regulación para la IA en 2027.',x:'California firmó la Orden Ejecutiva N-16-26 para preparar la aplicación de proyectos de ley de seguridad en IA. La Casa Blanca firmó el memo NSPM-19 de ciberseguridad para agencias federales.',s:['bfw']},
  {d:'2026-12-10',g:'Herramienta',h:0,t:'Claude Duet abre para todos, sin lista de espera',y:'Disponible en más de 150 países para los planes pagos.',x:'Sale de research preview para usuarios Pro, Max, Ultra y Team.',s:['bfw','gab']},
  {d:'2026-12-10',g:'Modelo',h:0,t:'Transcripción más barata: Gemini Transcribe y Cohere Transcribe 2',y:'Pasar audio a texto cuesta menos y se equivoca menos.',x:'Google lanzó Gemini Transcribe 1 y Transcribe Live 1. Cohere liberó Transcribe 2 (2B) y Transcribe 2 Nano (450M) con pesos abiertos el 7 de diciembre.',s:['bfw','gab']},
- {d:'2026-12-10',g:'Negocio',h:0,t:'TIME elige a Dario Amodei como Persona del Año',y:'El CEO de Anthropic, reconocido por el año de la IA.',x:'Es el octavo líder empresarial en recibir el título en solitario.',s:['bfw']},
- {d:'2026-12-09',g:'Modelo',h:1,t:'Midjourney V9 pasa a ser el modelo por defecto',y:'Mejor texto en imágenes y vista previa en vivo.',x:'Suma previsualización en vivo, reescalado a 4K, modo “thinking” y mejor tipografía. Solo en la web y Discord.',s:['bfw']},
- {d:'2026-12-09',g:'Agentes',h:0,t:'Gemini Agent deja elegir modelo, incluido Claude',y:'Un mismo agente, el modelo que prefieras.',x:'Google también presentó Gemini minis, pequeños agentes de ayuda.',s:['bfw']},
- {d:'2026-12-09',g:'Modelo',h:0,t:'Ideogram 4.6 Dev, con pesos abiertos',y:'Un buen generador de imágenes que corre en tu propia GPU.',x:'9,3B parámetros. Sus versiones fp8 y nf4 entran en una GPU de 24 GB.',s:['bfw']}
+ {d:'2026-12-10',g:'Negocio',h:0,t:'TIME elige a Dario Amodei como Persona del Año',y:'El CEO de Anthropic, reconocido por el año de la IA.',x:'Es el octavo líder empresarial en recibir el título en solitario.',s:['bfw']}
 ];
 
 const ROUTES = [
