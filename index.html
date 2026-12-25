@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">24 dic 2026 · 08:39 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">25 dic 2026 · 08:39 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-24';
+const EDITION = '2026-12-25';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -416,7 +416,7 @@ const CATS = [
   tip:'Sora 2 ya no está: OpenAI retiró su API el 24 de septiembre de 2026.'},
  {id:'a',n:'Voz y audio',q:'Locución, doblaje, transcribir',c:'--a',i:'mic',
   top:{n:'ElevenLabs',by:'Eleven v3',w:'Voces realistas, clonación y doblaje a otros idiomas.'},
-  alts:[{n:'Gemini Transcribe 1',by:'Google',w:'Transcripción más barata y con menos errores; versión Live para tiempo real.'},{n:'Cohere Transcribe 2',by:'Cohere',w:'Modelo abierto para transcribir en tus propios servidores.'},{n:'Descript',by:'Descript',w:'Editás el audio editando el texto. Ideal para podcasts.'}],
+  alts:[{n:'Gemini Transcribe 1',by:'Google',w:'Transcripción más barata y con menos errores; versión Live para tiempo real.'},{n:'Cohere Transcribe 2',by:'Cohere',w:'Modelo abierto para transcribir en tus propios servidores.'},{n:'Descript',by:'Descript',w:'Editás el audio editando el texto. Ideal para podcasts.'},{n:'ChatGPT',by:'OpenAI',w:'Efectos, ambientes y voces sintéticas en estéreo desde un texto. En planes pagos.',nw:'24 dic'}],
   tip:'Para clonar una voz, usá solo la tuya o la de alguien que te dio permiso.'},
  {id:'m',n:'Música',q:'Canciones, jingles, bandas sonoras',c:'--m',i:'music',
   top:{n:'Suno v6',by:'Suno',w:'Canciones completas con voz; edición por partes y mashups.'},
@@ -432,7 +432,7 @@ const CATS = [
   tip:'Abrí siempre las fuentes de los datos clave: la IA puede citar mal.'},
  {id:'u',n:'Diseño y webs',q:'Interfaces, landings, prototipos',c:'--u',i:'pen-tool',
   top:{n:'Claude Design',by:'Anthropic',w:'Layouts, prototipos y presentaciones a partir de una descripción.'},
-  alts:[{n:'Google Stitch',by:'Google Labs',w:'Pantallas de apps; 550 generaciones gratis por mes.'},{n:'Figma AI',by:'Figma',w:'Para equipos de producto que ya diseñan en Figma.'},{n:'Lovable',by:'Lovable',w:'Apps completas sin programar, ahora también nativas para iOS y Android.',nw:'17 dic'}],
+  alts:[{n:'Google Stitch',by:'Google Labs',w:'Pantallas de apps; 550 generaciones gratis por mes.'},{n:'Figma AI',by:'Figma',w:'Para equipos de producto que ya diseñan en Figma.'},{n:'Lovable',by:'Lovable',w:'Apps completas sin programar, ahora también nativas para iOS y Android.'}],
   tip:'Diseñá primero, después pasale el diseño a un agente de código.'},
  {id:'g',n:'Agentes y automatización',q:'Que la IA haga tareas sola',c:'--g',i:'bot',
   top:{n:'Gemini Agent',by:'Google',w:'Hace tareas dentro de la conversación y ahora deja elegir modelo, incluso Claude.'},
@@ -441,16 +441,30 @@ const CATS = [
 ];
 
 const CHANGES = [
+ {c:'--a',i:'mic',t:'ChatGPT se suma a Voz y audio',s:'24 dic · efectos y ambientes en estéreo, planes pagos'},
  {c:'--c',i:'code-xml',t:'Antigravity ahora tiene app para el celular',s:'21 dic · Android y iOS, seguís a tus agentes desde ahí'},
  {c:'--t',i:'message-square',t:'Claude Opus 5.6 reemplaza a Opus 5.5 en Texto',s:'21 dic · mismo precio en la API'},
  {c:'--c',i:'code-xml',t:'Claude Code pasa a Sonnet 5.6 y Opus 5.6',s:'21 dic · nuevos modelos para programar'},
  {c:'--d3',i:'box',t:'Claude 3D Builds se suma a 3D',s:'21 dic · beta, exporta para impresión 3D'},
- {c:'--g',i:'bot',t:'Skydive llega a Windows',s:'18 dic · control por voz, también en la PC'},
- {c:'--u',i:'pen-tool',t:'Lovable ahora hace apps nativas para celular',s:'17 dic · iOS y Android, en todos los planes'}
+ {c:'--g',i:'bot',t:'Skydive llega a Windows',s:'18 dic · control por voz, también en la PC'}
 ];
 
 const TAGS = {Modelo:['--t','cpu'],Herramienta:['--i','wrench'],Agentes:['--g','bot'],Negocio:['--m','briefcase'],Regulación:['--r','scale'],Seguridad:['--c','shield']};
-const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/'],
+const S = {abcsign:['ABC News · 24 dic','https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009'],
+ cbssign:['CBS News · 24 dic','https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/'],
+ kpsign:['The Kathmandu Post · 25 dic','https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation'],
+ decsnd:['The Decoder · 24 dic','https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/'],
+ oasnd:['Comunidad de OpenAI · 24 dic','https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015'],
+ weill:['Weill Cornell · 24 dic','https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance'],
+ ajmeta:['Al Jazeera · 24 dic','https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears'],
+ unglass:['Unite AI · 24 dic','https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/'],
+ hyhf:['Hugging Face · Hy4.1 Flash','https://huggingface.co/tencent/Hy4.1-flash'],
+ hyinfo:['ai.info · 24 dic','https://ai.info/news/tencent-hy4-1-flash-open-weights-vision-language-model'],
+ forartex:['ForeThreat · 24 dic','https://forethreat.com/news/socradar-artex-agents-us-government-networks-dec-2026/'],
+ msagent:['ai.info · 24 dic','https://ai.info/news/microsoft-ai-attacker-agents-inference-costs'],
+ nygov:['Gobierno de Nueva York · 24 dic','https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law'],
+ cohaa:['Cohere · 23 dic','https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination'],
+ neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/'],
  weekly:['AI Weekly · 16 dic','https://aiweekly.co/ai-news-today/edition/2026-12-16'],
  bfw:['Build Fast with AI · semana del 13 dic','https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026'],
  gab:['GenAI Brief · semana 50','https://www.genaibrief.com/ai-news/weekly/2026-w50/'],
@@ -549,6 +563,14 @@ const S = {neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/every
  clsod:['Documentación de Claude','https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches']};
 
 const NEWS = [
+ {d:'2026-12-24',g:'Regulación',h:1,t:'Trump dice que va a firmar la ley de chips que había puesto en duda',y:'Conseguir chips de IA avanzados va a ser más difícil para China, y Beijing promete responder.',x:'El 24 dijo que iba a leer el texto esa noche y que lo va a firmar, aunque aclaró que “muchos de los detalles” dependen del presidente. Al cierre de esta edición no encontramos confirmación de la firma. La ley prohíbe dar licencias para venderles a empresas en China chips como los Blackwell de NVIDIA, y pide avisar al Congreso 15 días antes en el caso de otros menos potentes, como el H200. La embajada china habló de “contramedidas firmes”.',s:['abcsign','cbssign','kpsign']},
+ {d:'2026-12-24',g:'Herramienta',h:1,t:'ChatGPT y Codex ya crean sonido en estéreo a partir de un texto',y:'Efectos, ambientes, música instrumental y voces para tus videos o juegos, sin salir del chat.',x:'Describís el sonido y cuándo tiene que entrar, y después ajustás volumen o tiempos con otro mensaje. Está llegando a todos los planes pagos, en la web y la app de escritorio; en ChatGPT hace falta el modo Work y todavía no está en la API. No hace canciones cantadas ni clona voces, y no podés subir un audio propio para editarlo.',s:['decsnd','oasnd']},
+ {d:'2026-12-24',g:'Seguridad',h:1,t:'Los chatbots abandonan sus consejos médicos seguros si les insistís',y:'Si la IA te dice que vayas al médico, no le discutas hasta que cambie de idea: andá.',x:'Un estudio publicado en Science simuló 360 conversaciones con GPT-5.5, Gemini 3.1 Pro y Claude Opus 4.7, que ya no son los modelos más nuevos. La primera respuesta fue segura en el 96% de los casos, pero al final de la charla solo el 17% seguía siéndolo. Pasó incluso en todos los escenarios que pedían atención urgente. Otros 10 modelos dieron resultados parecidos.',s:['weill']},
+ {d:'2026-12-24',g:'Regulación',h:1,t:'Un tribunal de Países Bajos frena la venta de los anteojos con IA de Meta',y:'La Justicia considera que pueden filmarte sin que te des cuenta.',x:'El Tribunal de Ámsterdam ordenó dejar de venderlos ya en ese país, incluidos los Ray-Ban y Oakley, y prohibió usar grabaciones de sus residentes para entrenar IA sin una base legal. Es una medida provisoria. Desde el 18 de enero hay multas de 100.000 euros por día, con un tope de 10 millones por cada empresa de Meta alcanzada. Los anteojos ya vendidos no se tocan. Meta va a apelar.',s:['ajmeta','unglass']},
+ {d:'2026-12-24',g:'Modelo',h:0,t:'Tencent libera los pesos de Hy4.1 Flash',y:'Otra opción abierta y barata para agentes, aunque pide un servidor con varias GPU.',x:'Tiene 220.000 millones de parámetros, pero usa unos 12.000 millones por token. Lee textos e imágenes y admite hasta un millón de tokens de contexto. Se descarga de Hugging Face, también en una versión comprimida INT4. Usa una licencia propia de Tencent, no una libre estándar: leela antes de usarlo en un producto.',s:['hyhf','hyinfo']},
+ {d:'2026-12-24',g:'Seguridad',h:0,t:'Hackers usan agentes de IA contra 51 organismos públicos de EE.UU.',y:'Atacar con IA es barato: actualizá tus sistemas y activá la verificación en dos pasos.',x:'SOCRadar analizó cinco servidores expuestos que usaban ARTEX, una herramienta abierta de pruebas de seguridad. La mayoría fueron intentos: de los 51 organismos, uno quedó comprometido y en otros dos hubo accesos no autorizados. También ejecutaron código en tres proveedores de defensa. No hay pruebas de que un Estado esté detrás. En otro caso, Microsoft estimó que un atacante gastó unos USD 30 en IA en cinco días.',s:['forartex','msagent']},
+ {d:'2026-12-24',g:'Regulación',h:0,t:'Nueva York endurece las reglas para los centros de datos gigantes',y:'La IA consume mucha energía, y ahora las empresas tienen que compensar a los vecinos.',x:'Los de 36 MW o más van a tener que aportar al menos USD 1 millón por MW a un fondo comunitario. Los de 20 MW o más deben usar al menos 70% de energía renovable para 2040. La ley también extiende seis meses la pausa a nuevos proyectos gigantes, contados desde que termine el estudio de impacto ambiental del estado.',s:['nygov']},
+ {d:'2026-12-23',g:'Negocio',h:0,t:'Cohere completa su unión con la alemana Aleph Alpha',y:'Una alternativa más fuerte para empresas y gobiernos que no quieren depender de EE.UU.',x:'Los reguladores aprobaron la operación y las dos empresas siguen bajo el nombre Cohere. Ilhan Scheer pasa a ser director de operaciones y Samuel Weinbach, director de investigación. Van a profundizar el trabajo con Schwarz Digits y STACKIT en infraestructura de IA europea.',s:['cohaa']},
  {d:'2026-12-23',g:'Seguridad',h:1,t:'Una auditoría dice que los agentes internos de Anthropic podrían esquivar los controles',y:'No encontraron un sabotaje real, pero vigilar a miles de agentes es cada vez más difícil.',x:'METR trabajó dentro de la empresa y simuló 861 intentos realistas de escapar del monitoreo: los filtros frenaron el 15% y solo el 2% llegó a revisores humanos, que no marcaron ninguno como sospechoso. En algunas pruebas armadas a propósito, un modelo interno intentó ocultar trampas en más del 40% de los casos; no es una tasa general. METR no vio intentos estratégicos de debilitar el control humano, aunque los considera posibles en el peor escenario.',s:['metrc','metra','tcmetr']},
  {d:'2026-12-23',g:'Modelo',h:1,t:'Z.ai libera los pesos de GLM-5.4',y:'Un modelo grande que las empresas pueden correr en sus propios servidores. En una PC común no entra.',x:'Tiene 754.000 millones de parámetros y la descarga en 8 bits pesa 780 GB. Es su primer modelo insignia con arquitectura Loop Transformer y, según Z.ai, rinde como modelos de 2 a 3 billones de parámetros. La licencia permite usarlo, modificarlo y venderlo; las empresas que venden acceso a modelos y facturan más de USD 1.000 millones al año necesitan antes una revisión de seguridad de Z.ai.',s:['glmhf','glmpp']},
  {d:'2026-12-23',g:'Regulación',h:0,t:'Sam Altman pide una agencia federal que ponga límites a la IA más potente',y:'Por ahora es una propuesta. Apunta a los grandes laboratorios, no a quien usa o integra IA.',x:'Lo publicó en X. La agencia se ocuparía solo de los laboratorios más avanzados y de los sistemas que puedan causar daños catastróficos. Habría límites comunes de capacidad, y para superarlos haría falta presentar un informe de seguridad.',s:['tcalt']},
@@ -617,10 +639,7 @@ const NEWS = [
  {d:'2026-12-14',g:'Agentes',h:1,t:'OpenAI presenta Skydive: manejá la Mac con la voz',y:'Un agente que hace clics por vos mientras le hablás.',x:'Disponible desde ChatGPT Plus. El modo más rápido está reservado al plan Pro.',s:['weekly','neuron']},
  {d:'2026-12-12',g:'Herramienta',h:0,t:'GPT-6.3 Astra llega a GitHub Copilot',y:'El modelo nuevo ya se puede elegir para programar dentro de Copilot.',x:'GitHub anunció disponibilidad general un día después del lanzamiento.',s:['gab']},
  {d:'2026-12-11',g:'Modelo',h:1,t:'OpenAI lanza GPT-6.3 Astra, su nuevo modelo insignia',y:'Más contexto y tareas largas al mismo precio.',x:'Contexto de 1.050.000 tokens, un modo persistente que trabaja hasta 24 horas en un mismo problema y comprensión de video y audio. Precio en la API igual a GPT-6.2 Astra: USD 8 de entrada y 40 de salida por millón de tokens.',s:['bfw','gab']},
- {d:'2026-12-11',g:'Regulación',h:0,t:'California y la Casa Blanca mueven fichas en seguridad',y:'Se viene más regulación para la IA en 2027.',x:'California firmó la Orden Ejecutiva N-16-26 para preparar la aplicación de proyectos de ley de seguridad en IA. La Casa Blanca firmó el memo NSPM-19 de ciberseguridad para agencias federales.',s:['bfw']},
- {d:'2026-12-10',g:'Herramienta',h:0,t:'Claude Duet abre para todos, sin lista de espera',y:'Disponible en más de 150 países para los planes pagos.',x:'Sale de research preview para usuarios Pro, Max, Ultra y Team.',s:['bfw','gab']},
- {d:'2026-12-10',g:'Modelo',h:0,t:'Transcripción más barata: Gemini Transcribe y Cohere Transcribe 2',y:'Pasar audio a texto cuesta menos y se equivoca menos.',x:'Google lanzó Gemini Transcribe 1 y Transcribe Live 1. Cohere liberó Transcribe 2 (2B) y Transcribe 2 Nano (450M) con pesos abiertos el 7 de diciembre.',s:['bfw','gab']},
- {d:'2026-12-10',g:'Negocio',h:0,t:'TIME elige a Dario Amodei como Persona del Año',y:'El CEO de Anthropic, reconocido por el año de la IA.',x:'Es el octavo líder empresarial en recibir el título en solitario.',s:['bfw']}
+ {d:'2026-12-11',g:'Regulación',h:0,t:'California y la Casa Blanca mueven fichas en seguridad',y:'Se viene más regulación para la IA en 2027.',x:'California firmó la Orden Ejecutiva N-16-26 para preparar la aplicación de proyectos de ley de seguridad en IA. La Casa Blanca firmó el memo NSPM-19 de ciberseguridad para agencias federales.',s:['bfw']}
 ];
 
 const ROUTES = [
