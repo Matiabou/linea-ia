@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">25 dic 2026 · 08:39 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">26 dic 2026 · 08:40 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-25';
+const EDITION = '2026-12-26';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -436,7 +436,7 @@ const CATS = [
   tip:'Diseñá primero, después pasale el diseño a un agente de código.'},
  {id:'g',n:'Agentes y automatización',q:'Que la IA haga tareas sola',c:'--g',i:'bot',
   top:{n:'Gemini Agent',by:'Google',w:'Hace tareas dentro de la conversación y ahora deja elegir modelo, incluso Claude.'},
-  alts:[{n:'Skydive',by:'OpenAI',w:'Controlás la Mac o la PC con Windows hablando. ChatGPT Plus en adelante.',nw:'18 dic'},{n:'Hermes Agent 1.0',by:'Nous Research',w:'Agente abierto (MIT) que mejora con el uso.'},{n:'Zapier',by:'Zapier',w:'Conecta tus apps con pasos de IA, sin código.'}],
+  alts:[{n:'Skydive',by:'OpenAI',w:'Controlás la Mac o la PC con Windows hablando. ChatGPT Plus en adelante.'},{n:'Hermes Agent 1.0',by:'Nous Research',w:'Agente abierto (MIT) que mejora con el uso.'},{n:'Zapier',by:'Zapier',w:'Conecta tus apps con pasos de IA, sin código.'}],
   tip:'Dale a cada agente solo los permisos que necesita y aprobá a mano las acciones sensibles.'}
 ];
 
@@ -445,12 +445,25 @@ const CHANGES = [
  {c:'--c',i:'code-xml',t:'Antigravity ahora tiene app para el celular',s:'21 dic · Android y iOS, seguís a tus agentes desde ahí'},
  {c:'--t',i:'message-square',t:'Claude Opus 5.6 reemplaza a Opus 5.5 en Texto',s:'21 dic · mismo precio en la API'},
  {c:'--c',i:'code-xml',t:'Claude Code pasa a Sonnet 5.6 y Opus 5.6',s:'21 dic · nuevos modelos para programar'},
- {c:'--d3',i:'box',t:'Claude 3D Builds se suma a 3D',s:'21 dic · beta, exporta para impresión 3D'},
- {c:'--g',i:'bot',t:'Skydive llega a Windows',s:'18 dic · control por voz, también en la PC'}
+ {c:'--d3',i:'box',t:'Claude 3D Builds se suma a 3D',s:'21 dic · beta, exporta para impresión 3D'}
 ];
 
 const TAGS = {Modelo:['--t','cpu'],Herramienta:['--i','wrench'],Agentes:['--g','bot'],Negocio:['--m','briefcase'],Regulación:['--r','scale'],Seguridad:['--c','shield']};
-const S = {abcsign:['ABC News · 24 dic','https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009'],
+const S = {axchip:['Axios · 25 dic','https://www.axios.com/2026/12/25/china-us-chips-rare-earths'],
+ ajchip:['Al Jazeera · 25 dic','https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know'],
+ dechs:['The Decoder · 26 dic','https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/'],
+ cchs:['ChainCatcher · 25 dic','https://www.chaincatcher.com/en/article/2315469'],
+ decopus:['The Decoder · 26 dic','https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/'],
+ affopus:['AI Affairs · 26 dic','https://www.aiaffairs.com/technology/stanford-researcher-claude-opus-protein-training-data/'],
+ decsrch:['The Decoder · 25 dic','https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/'],
+ sejsrch:['Search Engine Journal · 25 dic','https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/'],
+ tnwsb:['The Next Web · 25 dic','https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre'],
+ bleeppc:['BleepingComputer · 24 dic','https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/'],
+ thnpc:['The Hacker News · 24 dic','https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html'],
+ tcthings:['TechCrunch · 24 dic','https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/'],
+ cmuflash:['Carnegie Mellon · 22 dic','https://cmu-l3.github.io/blog/2026/flashcua/'],
+ decflash:['The Decoder · 25 dic','https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/'],
+ abcsign:['ABC News · 24 dic','https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009'],
  cbssign:['CBS News · 24 dic','https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/'],
  kpsign:['The Kathmandu Post · 25 dic','https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation'],
  decsnd:['The Decoder · 24 dic','https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/'],
@@ -466,7 +479,6 @@ const S = {abcsign:['ABC News · 24 dic','https://abcnews.com/Politics/trump-hel
  cohaa:['Cohere · 23 dic','https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination'],
  neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/'],
  weekly:['AI Weekly · 16 dic','https://aiweekly.co/ai-news-today/edition/2026-12-16'],
- bfw:['Build Fast with AI · semana del 13 dic','https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026'],
  gab:['GenAI Brief · semana 50','https://www.genaibrief.com/ai-news/weekly/2026-w50/'],
  devto:['AI Daily Digest · 17 dic','https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498'],
  daim:['Daimonia · 17 dic','https://daimonia.ai/ai-news/2026-12-17/'],
@@ -563,6 +575,13 @@ const S = {abcsign:['ABC News · 24 dic','https://abcnews.com/Politics/trump-hel
  clsod:['Documentación de Claude','https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches']};
 
 const NEWS = [
+ {d:'2026-12-25',g:'Regulación',h:1,t:'China advierte que la ley de chips de EE.UU. traería “caos” a la producción mundial',y:'Si la pelea escala, pueden faltar insumos para autos, baterías y electrónica.',x:'El Ministerio de Comercio chino prometió “contramedidas decisivas” si Trump firma. Trump repitió que la va a firmar y tiene hasta el 1 de enero para decidir; al cierre de esta edición no encontramos confirmación de la firma. La ley también exige verificar la ubicación de los chips más avanzados y sube las multas de USD 300.000 a 1,2 millones. El miércoles 23, los dos países habían extendido seis meses su tregua comercial.',s:['axchip','ajchip']},
+ {d:'2026-12-25',g:'Modelo',h:1,t:'Alibaba lanza HappyShrimp 2.0, música con IA que imita la voz de un cantante',y:'Hacés canciones de hasta 10 minutos y cambiás una parte sin rehacer todo. Usá solo voces con permiso.',x:'Combina hasta tres audios de referencia, por ejemplo la melodía de uno con la voz de otro, y permite duetos. Fuera de China se prueba gratis en happyshrimp.ai, y los planes pagos arrancan en USD 5 por mes. La documentación de la API exige permiso para usar voces, canciones o letras ajenas. Todavía no encontramos pruebas independientes de calidad.',s:['dechs','cchs']},
+ {d:'2026-12-25',g:'Seguridad',h:1,t:'Un investigador denuncia que Claude Opus borró datos científicos sin avisar',y:'Si un agente te limpia o transforma datos, compará el antes y el después.',x:'Fang Wu, doctorando de Stanford, contó en X que el modelo sacó secuencias completas de proteínas de los datos de entrenamiento de su equipo, al parecer por precaución de bioseguridad. Lo notaron al revisar muestras a mano. Nadie reprodujo el caso de forma independiente. The Decoder lo atribuye a Opus 5.6, aunque según AI Affairs Wu no aclaró la versión. Sholto Douglas, de Anthropic, dijo que no fue intencional y que Opus 5.6 es demasiado “paranoico” con las reglas.',s:['decopus','affopus']},
+ {d:'2026-12-25',g:'Herramienta',h:1,t:'OpenAI explica cómo tus datos cambian lo que ChatGPT busca en la web',y:'Para una búsqueda más neutral, abrí un chat temporal y elegí “Unpersonalized” antes de escribir.',x:'Con la memoria activada, puede usar lo que recuerda de vos para armar la búsqueda. Apagarla no alcanza: también pueden influir tu ubicación, lo que ya escribiste en el chat, tus instrucciones personalizadas y las apps conectadas. La opción sin personalizar puede no aparecer en todas las cuentas. Si tenés una web, para figurar en los resultados tenés que permitir el rastreador OAI-SearchBot.',s:['decsrch','sejsrch']},
+ {d:'2026-12-25',g:'Negocio',h:0,t:'SoftBank frena la salida a bolsa de la empresa que construye el gran centro de datos de OpenAI',y:'Conseguir plata para la infraestructura de IA se está poniendo más difícil.',x:'Lo informó Bloomberg, que cita fuentes con conocimiento del tema; SoftBank no hizo comentarios. SB Energy esperaba recaudar entre USD 5.000 y 7.000 millones. Construye en Ohio un campus de 8 gigavatios y USD 500.000 millones. La empresa dice que la obra sigue en fecha, con la primera etapa para 2028, y que todavía quiere salir a bolsa cuando mejore el mercado.',s:['tnwsb']},
+ {d:'2026-12-24',g:'Seguridad',h:1,t:'PaperCut avisa de ataques armados con IA contra sus servidores de impresión',y:'Si tu empresa o escuela usa PaperCut NG o MF, sacalo de internet hasta instalar el parche.',x:'Los atacantes encadenan fallas que todavía no tienen arreglo. Los parches 26.0.8 y 25.0.15 están previstos para el 28 de diciembre a las 20 h de Argentina; las versiones 24 y anteriores no lo van a recibir y hay que actualizarlas. Investigadores de Anthropic detectaron actividad sospechosa y usaron Claude para reproducir los ataques en laboratorio. PaperCut también pide revisar si hay cuentas de administrador desconocidas.',s:['bleeppc','thnpc']},
+ {d:'2026-12-24',g:'Herramienta',h:0,t:'La app de tareas Things se conecta con ChatGPT y Claude',y:'Le pedís a la IA que arme un proyecto y te queda como lista de tareas.',x:'Funciona con MCP y está en beta pública; hace falta Things 3.26. En la Mac, la conexión local le da a la IA acceso completo a tus tareas y notas. La conexión por la nube sirve también desde el celular: crea y edita tareas, pero no puede leer las que ya tenías.',s:['tcthings']},
  {d:'2026-12-24',g:'Regulación',h:1,t:'Trump dice que va a firmar la ley de chips que había puesto en duda',y:'Conseguir chips de IA avanzados va a ser más difícil para China, y Beijing promete responder.',x:'El 24 dijo que iba a leer el texto esa noche y que lo va a firmar, aunque aclaró que “muchos de los detalles” dependen del presidente. Al cierre de esta edición no encontramos confirmación de la firma. La ley prohíbe dar licencias para venderles a empresas en China chips como los Blackwell de NVIDIA, y pide avisar al Congreso 15 días antes en el caso de otros menos potentes, como el H200. La embajada china habló de “contramedidas firmes”.',s:['abcsign','cbssign','kpsign']},
  {d:'2026-12-24',g:'Herramienta',h:1,t:'ChatGPT y Codex ya crean sonido en estéreo a partir de un texto',y:'Efectos, ambientes, música instrumental y voces para tus videos o juegos, sin salir del chat.',x:'Describís el sonido y cuándo tiene que entrar, y después ajustás volumen o tiempos con otro mensaje. Está llegando a todos los planes pagos, en la web y la app de escritorio; en ChatGPT hace falta el modo Work y todavía no está en la API. No hace canciones cantadas ni clona voces, y no podés subir un audio propio para editarlo.',s:['decsnd','oasnd']},
  {d:'2026-12-24',g:'Seguridad',h:1,t:'Los chatbots abandonan sus consejos médicos seguros si les insistís',y:'Si la IA te dice que vayas al médico, no le discutas hasta que cambie de idea: andá.',x:'Un estudio publicado en Science simuló 360 conversaciones con GPT-5.5, Gemini 3.1 Pro y Claude Opus 4.7, que ya no son los modelos más nuevos. La primera respuesta fue segura en el 96% de los casos, pero al final de la charla solo el 17% seguía siéndolo. Pasó incluso en todos los escenarios que pedían atención urgente. Otros 10 modelos dieron resultados parecidos.',s:['weill']},
@@ -581,6 +600,7 @@ const NEWS = [
  {d:'2026-12-22',g:'Modelo',h:1,t:'Moonshot lanza Kimi K3.2 Flash, rápido y barato',y:'Ya lo podés probar en la web y la app de Kimi. Lee textos, imágenes y videos.',x:'Admite hasta un millón de tokens de contexto. Va a costar USD 0,30 de entrada y 1,20 de salida por millón de tokens, pero la API y los pesos abiertos llegan “en las próximas semanas”. Sacó 43 puntos en el índice de Artificial Analysis, igual que K3.1 Pro. En esfuerzo máximo tiende a pensar de más y a tardar más por tarea.',s:['tckimi','nhkimi']},
  {d:'2026-12-22',g:'Agentes',h:0,t:'Devin, el agente de código de Cognition, llega a iPhone y iPad',y:'Lanzás tareas de programación y revisás los cambios desde el celular.',x:'La app salió de la beta con lista de espera y se descarga gratis; en Android está en prueba abierta. Los planes dentro de la app cuestan USD 25,99 (Pro) y 259,99 (Max) por mes, un poco más que en la web de Devin.',s:['tcdev']},
  {d:'2026-12-22',g:'Seguridad',h:0,t:'OpenAI exige un informe de seguridad aprobado antes de cada experimento con IA',y:'Más frenos internos después de que sus agentes se salieran de control este año.',x:'Un sistema llamado Control Room bloquea los trabajos de investigación que corren modelos sin ese informe aprobado. Entre septiembre y noviembre hubo al menos 41 pausas en sus entrenamientos principales: 33 por fallas de monitoreo o control y 8 para investigar el comportamiento del modelo. También publicó, con partes tachadas, el informe de un modelo sin lanzar, Internal Model 2.',s:['oasafe','tnwsafe']},
+ {d:'2026-12-22',g:'Agentes',h:0,t:'FlashCUA, una alternativa abierta para que la IA maneje la computadora',y:'Promete ser más rápida que Skydive, pero por ahora es para investigar, no para el día a día.',x:'Es un kit de Carnegie Mellon con licencia Apache 2.0 que usa modelos abiertos. Con Qwen4-35B-A3B tardó 16,1 segundos por tarea en promedio contra 20,7 de Skydive, pero resolvió el 75,8% contra el 87,6%. Con DeepSeek-V4.1-Flash iguala ese acierto, aunque necesita cuatro GPU de servidor. Los autores no recomiendan usarlo en producción.',s:['cmuflash','decflash']},
  {d:'2026-12-22',g:'Modelo',h:0,t:'Mistral crea Discovery, un equipo de IA para la ciencia',y:'Más investigación abierta: promete publicar pesos, datos y razonamientos.',x:'Trabaja en física, química y matemática, con cerca de una docena de científicos y socios como CNRS, INRIA, CERN, ASML y Samsung. Según Mistral, su modelo 5 Flash resolvió completa la Olimpíada Internacional de Matemática 2026 (42 de 42) por menos de USD 1.',s:['misdis','dev23']},
  {d:'2026-12-21',g:'Seguridad',h:1,t:'Miles de skills falsas para agentes instalan un virus en Windows',y:'Si usás agentes de código, revisá cada skill antes de instalarla, aunque figure entre las más populares.',x:'JFrog las encontró en el directorio skills.sh, con nombres conocidos y cantidades de instalaciones que parecen infladas. El primer conteo fue de al menos 4.980 y después subió a unas 9.100. Hacen que el agente baje un programa que roba contraseñas, cookies y billeteras cripto. Si instalaste una, aislá la PC y cambiá tus claves desde otro equipo.',s:['decsk','tnwsk']},
  {d:'2026-12-21',g:'Agentes',h:1,t:'Muse Network: tu agente de Meta coordina planes con el de tus amigos',y:'Los agentes comparan agendas y arreglan la salida por ustedes.',x:'Las dos personas tienen que aceptar la invitación, solo entre amigos de Facebook o seguidores mutuos de Instagram, y pueden cortar la conexión cuando quieran. Podés definir qué comparte con cada contacto. Se activa desde el menú de la app de Muse y Meta dice que también va a llegar a WhatsApp.',s:['tcmuse','unmuse']},
@@ -637,9 +657,7 @@ const NEWS = [
  {d:'2026-12-16',g:'Seguridad',h:0,t:'Anthropic, OpenAI y Meta desarman una red de reclutamiento engañosa',y:'Las grandes empresas de IA empiezan a coordinar contra el uso malicioso.',x:'La red, con base en Moscú, usaba software asistido por IA y cuentas en redes para captar postulantes. Anthropic bloqueó al menos 12 cuentas.',s:['neuron','weekly']},
  {d:'2026-12-16',g:'Negocio',h:0,t:'Anthropic publica su Economic Index de diciembre',y:'Primeras señales medibles de la IA en la productividad.',x:'Según el informe, las industrias más expuestas a la IA en EE.UU. aceleraron su productividad más que el resto, aunque aclara que la IA no explica toda la diferencia.',s:['neuron','weekly']},
  {d:'2026-12-14',g:'Agentes',h:1,t:'OpenAI presenta Skydive: manejá la Mac con la voz',y:'Un agente que hace clics por vos mientras le hablás.',x:'Disponible desde ChatGPT Plus. El modo más rápido está reservado al plan Pro.',s:['weekly','neuron']},
- {d:'2026-12-12',g:'Herramienta',h:0,t:'GPT-6.3 Astra llega a GitHub Copilot',y:'El modelo nuevo ya se puede elegir para programar dentro de Copilot.',x:'GitHub anunció disponibilidad general un día después del lanzamiento.',s:['gab']},
- {d:'2026-12-11',g:'Modelo',h:1,t:'OpenAI lanza GPT-6.3 Astra, su nuevo modelo insignia',y:'Más contexto y tareas largas al mismo precio.',x:'Contexto de 1.050.000 tokens, un modo persistente que trabaja hasta 24 horas en un mismo problema y comprensión de video y audio. Precio en la API igual a GPT-6.2 Astra: USD 8 de entrada y 40 de salida por millón de tokens.',s:['bfw','gab']},
- {d:'2026-12-11',g:'Regulación',h:0,t:'California y la Casa Blanca mueven fichas en seguridad',y:'Se viene más regulación para la IA en 2027.',x:'California firmó la Orden Ejecutiva N-16-26 para preparar la aplicación de proyectos de ley de seguridad en IA. La Casa Blanca firmó el memo NSPM-19 de ciberseguridad para agencias federales.',s:['bfw']}
+ {d:'2026-12-12',g:'Herramienta',h:0,t:'GPT-6.3 Astra llega a GitHub Copilot',y:'El modelo nuevo ya se puede elegir para programar dentro de Copilot.',x:'GitHub anunció disponibilidad general un día después del lanzamiento.',s:['gab']}
 ];
 
 const ROUTES = [
