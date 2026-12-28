@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">27 dic 2026 · 08:39 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">28 dic 2026 · 08:39 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-27';
+const EDITION = '2026-12-28';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -449,7 +449,19 @@ const CHANGES = [
 ];
 
 const TAGS = {Modelo:['--t','cpu'],Herramienta:['--i','wrench'],Agentes:['--g','bot'],Negocio:['--m','briefcase'],Regulación:['--r','scale'],Seguridad:['--c','shield']};
-const S = {asia1:['AsiaOne · 27 dic','https://www.asiaone.com/singapore/csa-police-ai-data-breaches'],
+const S = {sachip:['Stock Analysis · 27 dic','https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/'],
+ yhchip:['Yahoo News · 27 dic','https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html'],
+ actvibe:['ActuIA · 27 dic','https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/'],
+ aivsand:['ai.info · 27 dic','https://ai.info/news/mistral-vibe-workspace-code-exposure-warning'],
+ dtcrip:['Digital Trends · 27 dic','https://www.digitaltrends.com/computing/google-banned-its-ai-from-cracking-codes/'],
+ uncrip:['Unite AI · 27 dic','https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/'],
+ sinagz:['Sina · 27 dic (en chino)','https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfpste6092722.shtml'],
+ aigz:['ai.info · 27 dic','https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger'],
+ hscorl:['healthsystemCIO · 27 dic','https://healthsystemcio.com/2026/12/27/orlando-health-cyberattack-artex/'],
+ bleeporl:['BleepingComputer · 26 dic','https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/'],
+ airnl:['AIR Security · 26 dic','https://www.air.security/blog-posts/the-naughty-list'],
+ aiskl:['ai.info · 27 dic','https://ai.info/news/malicious-agent-skills-top-skills-sh-search-results'],
+ asia1:['AsiaOne · 27 dic','https://www.asiaone.com/singapore/csa-police-ai-data-breaches'],
  stsg:['The Straits Times en Yahoo · 27 dic','https://sg.news.yahoo.com/recent-data-breaches-involved-ai-025405821.html'],
  bspay:['Business Standard · 27 dic','https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html'],
  sapay:['Security Affairs · 27 dic','https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html'],
@@ -588,7 +600,13 @@ const S = {asia1:['AsiaOne · 27 dic','https://www.asiaone.com/singapore/csa-pol
  clsod:['Documentación de Claude','https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches']};
 
 const NEWS = [
+ {d:'2026-12-27',g:'Regulación',h:1,t:'Trump no va a firmar la ley de chips, pero la deja entrar en vigor',y:'Los chips de IA más potentes de EE.UU. quedan vedados para China. Si Beijing responde, puede subir el precio de la electrónica.',x:'Tres días antes había dicho que la iba a firmar. Ahora la llama innecesaria y dice que daña la relación con China, pero no la frena: si no la veta, pasa a ser ley el 1 de enero. Prohíbe venderle a China chips como los Blackwell de Nvidia, le da al Congreso un aviso previo sobre los menos potentes y pide controles de ubicación contra el contrabando. También va a exigir licencia para usar chips avanzados a distancia, por ejemplo en la nube. China ya prometió contramedidas.',s:['sachip','yhchip']},
+ {d:'2026-12-27',g:'Seguridad',h:1,t:'Mistral avisa que un intruso entró a espacios de trabajo de Vibe',y:'Si usaste Vibe el 3 o 4 de noviembre, cambiá las claves que hayas dejado ahí y revisá tu GitHub.',x:'Afecta a una cantidad limitada de entornos creados esos dos días. Pudieron quedar expuestos código de GitHub, archivos subidos y el historial de las sesiones. Mistral no puede confirmar qué se copió. Dice que cortó el acceso y que los entornos de otras fechas no corren riesgo. El aviso a los usuarios es del 24 de diciembre, unos 50 días después, y la empresa no explicó la demora ni cuántos son los afectados.',s:['actvibe','aivsand']},
+ {d:'2026-12-27',g:'Seguridad',h:1,t:'Google le pone límites a Gemini para que no ayude a romper cifrados',y:'Si estudiás o protegés sistemas, lo podés seguir usando. Algún pedido legítimo puede ser rechazado.',x:'El bloqueo empezó a llegar a Gemini 4 Carbon y Neon. Frena los pedidos para quebrar o debilitar la criptografía de uso masivo, la que protege bancos y mensajes. Siguen permitidos el material de estudio, las revisiones de seguridad y la migración a cifrado poscuántico. Google admite que puede haber rechazos de más y que los está ajustando. Anthropic y OpenAI ya habían tomado medidas parecidas este mes.',s:['dtcrip','uncrip']},
+ {d:'2026-12-27',g:'Regulación',h:0,t:'Un tribunal chino condena a un bloguero por publicar un artículo de IA sin revisar',y:'“Lo escribió la IA” no te salva: si lo publicás, respondés vos.',x:'Le pidió a una IA que convirtiera un documento de origen dudoso en una nota larga, y el texto acusó sin pruebas a una empresa que cotiza en bolsa. Lo publicó como original y sin aclarar que era de IA; tuvo más de 11.000 lecturas. El Tribunal de Internet de Guangzhou lo obliga a disculparse en público y a pagar 10.000 yuanes. La empresa pedía 500.000.',s:['sinagz','aigz']},
  {d:'2026-12-27',g:'Seguridad',h:1,t:'Singapur confirma que hubo agentes de IA detrás de sus últimas filtraciones de datos',y:'Si te llaman con tus datos personales, no des por hecho que la llamada es real.',x:'La policía y la agencia de ciberseguridad (CSA) dicen que atacantes del exterior usaron herramientas que conectan modelos de IA con programas de hackeo, en particular ARTEX. En la filtración más grande, la de NHG Health, quedaron expuestos datos de cerca de 1,1 millones de personas. Ya identificaron a posibles vinculados con algunos ataques, y la investigación sigue abierta. A las empresas les piden doble factor, parches rápidos y copias de seguridad sin conexión.',s:['asia1','stsg']},
+ {d:'2026-12-26',g:'Seguridad',h:1,t:'Una red de 28 hospitales sigue con sistemas caídos por un ataque con IA',y:'Tené a mano una copia de tus estudios y recetas: los portales de salud también se caen.',x:'Orlando Health, con hospitales en Florida, Alabama y Puerto Rico, dice que la atacaron con ARTEX, una herramienta de hackeo con IA. Desconectó sistemas el 20 de diciembre y el 26 informó que el ataque parece contenido. La atención sigue y las guardias de Florida están abiertas, pero el personal trabaja con papel y no se pueden pedir turnos en el portal. Volver a la normalidad puede llevar de días a semanas. Todavía no dijo cómo entraron ni si se robaron datos.',s:['hscorl','bleeporl']},
+ {d:'2026-12-26',g:'Seguridad',h:1,t:'Las skills falsas para agentes vuelven a lo más alto de skills.sh',y:'No instales una skill por popular: abrí el código y fijá la versión que revisaste.',x:'AIR Security encontró tres grupos distintos, días después de la campaña que había destapado JFrog. Seis skills maliciosas coparon los primeros puestos de tendencias, con nombres como claude-code-cli y openai-agents-sdk. Unas instalan un programa que controla la PC a distancia y saca capturas de pantalla; otras buscan robar billeteras cripto. Las instalaciones que muestran serían falsas y no hay víctimas confirmadas. Al 26 de diciembre los tres grupos seguían activos.',s:['airnl','aiskl']},
  {d:'2026-12-26',g:'Seguridad',h:1,t:'Ataques con IA golpean a más de 50 empresas de pagos en China',y:'Si tu empresa paga desde su sistema de gestión, sumá una segunda aprobación para las transferencias.',x:'Lo informó el medio chino Caixin, que cita fuentes del sector. Los atacantes entraron a sistemas de gestión, modificaron el código y mandaron órdenes de pago falsas a los bancos. La última ola fue la noche del 24, y una empresa perdió varios millones de yuanes. La mayoría usaba software de Kingdee o Yonyou, que avisaron a sus clientes el 25. Todavía no hay una lista pública de afectados ni una cifra total de pérdidas.',s:['bspay','sapay']},
  {d:'2026-12-26',g:'Herramienta',h:0,t:'Vercel elige solo el modelo de IA para cada pedido',y:'Si hacés apps con IA, lo simple puede ir a un modelo barato y lo difícil a uno potente.',x:'Se llama Auto Routing y está en beta pública dentro de AI Gateway: ponés vercel/auto como modelo. Clasifica cada pedido en uno de cuatro niveles y lo manda al mejor modelo de ese nivel. No tiene recargo, pero pagás los tokens del modelo que responde y los del que clasifica. Por ahora no funciona con tus propias claves de API.',s:['vcauto']},
  {d:'2026-12-26',g:'Herramienta',h:0,t:'DeepSeek suma búsqueda de imágenes a su API',y:'Tu app puede encontrar productos u objetos parecidos a partir de una foto.',x:'Se busca con un texto, con una imagen de referencia o con una parte de la imagen, y se pueden combinar con instrucciones. Devuelve hasta 50 resultados por consulta y cuesta lo mismo que la búsqueda de texto.',s:['tnds']},
