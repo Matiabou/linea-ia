@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">28 dic 2026 · 08:39 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">29 dic 2026 · 08:40 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,16 +395,16 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-28';
+const EDITION = '2026-12-29';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
   top:{n:'GPT-6.3 Astra',by:'OpenAI · ChatGPT',w:'El nuevo modelo insignia: más de un millón de tokens de contexto y un modo que trabaja hasta 24 h en un problema.'},
-  alts:[{n:'Claude Opus 5.6',by:'Anthropic',w:'Textos largos, análisis fino y documentos complejos. Sonnet 5.6 es el modelo del plan gratis.',nw:'21 dic'},{n:'Gemini 4',by:'Google',w:'Muy fuerte en imagen, audio y video, y conectado a Gmail, Drive y Docs.'}],
+  alts:[{n:'Claude Opus 5.6',by:'Anthropic',w:'Textos largos, análisis fino y documentos complejos. Sonnet 5.6 es el modelo del plan gratis.'},{n:'Gemini 4',by:'Google',w:'Muy fuerte en imagen, audio y video, y conectado a Gmail, Drive y Docs.'}],
   tip:'Para trabajo diario los tres sirven. Elegí por ecosistema: el que ya pagás o el que se integra con tus herramientas.'},
  {id:'c',n:'Programación',q:'Apps, webs, scripts, bugs',c:'--c',i:'code-xml',
-  top:{n:'Claude Code',by:'Anthropic · Sonnet 5.6 / Opus 5.6',w:'Agente que trabaja en tu proyecto desde la terminal o la web. Ahora también por voz (beta).',nw:'21 dic'},
-  alts:[{n:'Codex',by:'OpenAI · GPT-6.3 Astra',w:'Ideal si ya pagás ChatGPT; tareas en la nube y control desde el celular.'},{n:'Cursor',by:'Editor',w:'Para ver y corregir al agente línea por línea dentro del editor.'},{n:'GitHub Copilot',by:'GitHub',w:'Más de 30 modelos; ya suma GPT-6.3 Astra. El mejor precio para equipos.'},{n:'Antigravity',by:'Google · Gemini',w:'Si construís sobre Google Cloud, Android o Firebase. Ahora con app para el celular.',nw:'21 dic'}],
+  top:{n:'Claude Code',by:'Anthropic · Sonnet 5.6 / Opus 5.6',w:'Agente que trabaja en tu proyecto desde la terminal o la web. Ahora también por voz (beta).'},
+  alts:[{n:'Codex',by:'OpenAI · GPT-6.3 Astra',w:'Ideal si ya pagás ChatGPT; tareas en la nube y, ahora, vista previa de apps de iPhone sin Mac.',nw:'28 dic'},{n:'Cursor',by:'Editor',w:'Para ver y corregir al agente línea por línea dentro del editor.'},{n:'GitHub Copilot',by:'GitHub',w:'Más de 30 modelos; ya suma GPT-6.3 Astra. El mejor precio para equipos.'},{n:'Antigravity',by:'Google · Gemini',w:'Si construís sobre Google Cloud, Android o Firebase. Ahora con app para el celular.'}],
   tip:'Sonnet 5.6 para el día a día; Opus 5.6 para migraciones grandes o arquitectura.'},
  {id:'i',n:'Imagen',q:'Ilustración, foto, edición',c:'--i',i:'image',
   top:{n:'Nano Banana 3',by:'Google · Gemini',w:'Edita un solo objeto, separa en capas, genera fondos transparentes y copia tu estilo.'},
@@ -424,7 +424,7 @@ const CATS = [
   tip:'Suno v6 se entrenó con catálogos licenciados de Warner, BMG y Believe.'},
  {id:'d3',n:'3D',q:'Modelos, personajes, mundos',c:'--d3',i:'box',
   top:{n:'Meshy',by:'Texto o imagen a 3D',w:'Modelos con textura listos para juegos y prototipos.'},
-  alts:[{n:'Tripo',by:'Tripo AI',w:'Topología limpia y rigging automático para animar personajes.'},{n:'Rodin',by:'Hyper3D',w:'Máximo detalle para productos y piezas de alta calidad.'},{n:'Hunyuan3D',by:'Tencent',w:'Abierto: lo corrés en tu propia máquina.'},{n:'Genie 4',by:'Google',w:'Genera mundos interactivos enteros, no solo objetos.'},{n:'Claude 3D Builds',by:'Anthropic',w:'Diseñás piezas describiéndolas y las exportás para imprimir en 3D. Beta en planes pagos.',nw:'21 dic'}],
+  alts:[{n:'Tripo',by:'Tripo AI',w:'Topología limpia y rigging automático para animar personajes.'},{n:'Rodin',by:'Hyper3D',w:'Máximo detalle para productos y piezas de alta calidad.'},{n:'Hunyuan3D',by:'Tencent',w:'Abierto: lo corrés en tu propia máquina.'},{n:'Genie 4',by:'Google',w:'Genera mundos interactivos enteros, no solo objetos.'},{n:'Claude 3D Builds',by:'Anthropic',w:'Diseñás piezas describiéndolas y las exportás para imprimir en 3D. Beta en planes pagos.'}],
   tip:'Para impresión 3D revisá siempre la malla: los modelos generados pueden tener agujeros.'},
  {id:'r',n:'Investigación',q:'Buscar, resumir, estudiar',c:'--r',i:'search',
   top:{n:'Perplexity',by:'Pro Search · Deep Research',w:'Respuestas con fuentes en vivo de la web.'},
@@ -441,15 +441,28 @@ const CATS = [
 ];
 
 const CHANGES = [
- {c:'--a',i:'mic',t:'ChatGPT se suma a Voz y audio',s:'24 dic · efectos y ambientes en estéreo, planes pagos'},
- {c:'--c',i:'code-xml',t:'Antigravity ahora tiene app para el celular',s:'21 dic · Android y iOS, seguís a tus agentes desde ahí'},
- {c:'--t',i:'message-square',t:'Claude Opus 5.6 reemplaza a Opus 5.5 en Texto',s:'21 dic · mismo precio en la API'},
- {c:'--c',i:'code-xml',t:'Claude Code pasa a Sonnet 5.6 y Opus 5.6',s:'21 dic · nuevos modelos para programar'},
- {c:'--d3',i:'box',t:'Claude 3D Builds se suma a 3D',s:'21 dic · beta, exporta para impresión 3D'}
+ {c:'--c',i:'code-xml',t:'Codex ahora muestra apps de iPhone y iPad en vivo',s:'28 dic · vista previa sin Mac, planes pagos'},
+ {c:'--a',i:'mic',t:'ChatGPT se suma a Voz y audio',s:'24 dic · efectos y ambientes en estéreo, planes pagos'}
 ];
 
 const TAGS = {Modelo:['--t','cpu'],Herramienta:['--i','wrench'],Agentes:['--g','bot'],Negocio:['--m','briefcase'],Regulación:['--r','scale'],Seguridad:['--c','shield']};
-const S = {sachip:['Stock Analysis · 27 dic','https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/'],
+const S = {sgcbs:['CBS News · 28 dic','https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/'],
+ sgupi:['UPI · 28 dic','https://www.upi.com/Top_News/World-News/2026/12/28/singapore-Megaspeed-charged/1301798433389'],
+ cod9:['9to5Mac · 28 dic','https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/'],
+ codtc:['TestingCatalog · 28 dic','https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/'],
+ saq4:['Stock Analysis · 28 dic','https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/'],
+ yhq4:['Yahoo Finance · 28 dic','https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html'],
+ aicnl:['ai.info · 28 dic','https://ai.info/news/china-draft-ai-law-first-legislative-review'],
+ rscnl:['Resultsense · 28 dic','https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/'],
+ decads:['The Decoder · 28 dic','https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/'],
+ serads:['Search Engine Roundtable','https://seroundtable.com/google-ads-ai-agents-block-42835.html'],
+ decswe:['The Decoder · 28 dic','https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/'],
+ arswe:['arXiv · Senior SWE-bench','https://arxiv.org/abs/2612.35119'],
+ tnwumb:['The Next Web · 28 dic','https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic'],
+ decumb:['The Decoder · 28 dic','https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/'],
+ aibsd:['ai.info · 28 dic','https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim'],
+ rubbsd:['Universidad de Waterloo','https://math.uwaterloo.ca/~mrubinst/openai_bsd/'],
+ sachip:['Stock Analysis · 27 dic','https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/'],
  yhchip:['Yahoo News · 27 dic','https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html'],
  actvibe:['ActuIA · 27 dic','https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/'],
  aivsand:['ai.info · 27 dic','https://ai.info/news/mistral-vibe-workspace-code-exposure-warning'],
@@ -600,6 +613,14 @@ const S = {sachip:['Stock Analysis · 27 dic','https://stockanalysis.com/news/tr
  clsod:['Documentación de Claude','https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches']};
 
 const NEWS = [
+ {d:'2026-12-28',g:'Herramienta',h:1,t:'Codex ya te muestra tu app de iPhone en vivo, sin Mac',y:'Describís una app, la probás al lado del chat y pedís cambios, incluso desde el celular.',x:'La vista previa para iPhone y iPad llegó a Codex Cloud, para ChatGPT Plus, Pro y Business. Corre en el navegador y admite solo una parte de SwiftUI, la herramienta de Apple para armar pantallas. No instala la app: para compilarla, firmarla e instalarla seguís necesitando una Mac con Xcode. OpenAI dice que la versión para Android viene más adelante.',s:['cod9','codtc']},
+ {d:'2026-12-28',g:'Negocio',h:1,t:'OpenAI no llega a sus metas de ingresos del trimestre, según el Financial Times',y:'ChatGPT sigue igual. Lo que se pone en duda es si los ingresos alcanzan para pagar tanto gasto en IA.',x:'El diario dice que gastó USD 13.500 millones de caja en el último trimestre y que sus ingresos crecen más lento desde el verano del norte, cuando llegó a un ritmo de 50.000 millones por año. Planea invertir unos 600.000 millones en cómputo hasta 2030 y apunta a salir a bolsa en la primera mitad de 2027. Tras la nota cayeron las acciones de proveedores como CoreWeave, Nebius y Oracle. Son datos de prensa, no cifras publicadas por OpenAI.',s:['saq4','yhq4']},
+ {d:'2026-12-28',g:'Regulación',h:1,t:'China empieza a tratar su primera ley general de IA',y:'Todavía no cambia nada: es un borrador en primera lectura.',x:'Tiene 81 artículos en seis capítulos. Propone controles por categorías y niveles, prevención de riesgos desde el desarrollo hasta el uso y responsabilidad legal para quien no cumpla con la seguridad. La sesión del Comité Permanente va del 28 al 31 de diciembre. No se informó cuándo se publica el texto completo ni cuántas lecturas faltan.',s:['aicnl','rscnl']},
+ {d:'2026-12-28',g:'Regulación',h:0,t:'Singapur acusa a Megaspeed por mover servidores con chips de Nvidia',y:'El caso más sonado de desvío de chips de IA llega a la justicia.',x:'La acusan de participar en el traspaso presuntamente ilegal de 576 servidores, valuados en USD 161,8 millones, a otra firma de Singapur, Superphi. Ya son siete empresas y cinco personas acusadas en la investigación. La causa sigue el 22 de febrero. En Estados Unidos, Megaspeed aparece en una investigación penal, pero no está acusada.',s:['sgcbs','sgupi']},
+ {d:'2026-12-28',g:'Agentes',h:0,t:'Google aclara qué agentes de IA va a frenar en sus plataformas de publicidad',y:'Si un agente te maneja Ad Manager o DV360 desde el navegador, pasalo a la API oficial.',x:'Desde enero de 2027, los agentes y navegadores autónomos van a necesitar permiso expreso de Google para entrar a esas plataformas. Las API oficiales y las integraciones autorizadas siguen habilitadas. Google Ads no entra en este cambio: la empresa aclaró que ahí no hay una prohibición general, aunque ya tiene reglas parecidas en sus términos.',s:['decads','serads']},
+ {d:'2026-12-28',g:'Agentes',h:0,t:'Un estudio mide cuánto pierden los agentes de código con pedidos vagos',y:'Contale al agente cómo querés la solución y qué ya sabés del problema: acierta bastante más.',x:'Senior SWE-bench probó 18 modelos en 95 tareas con instrucciones cortas, como las que daría un colega. En una prueba con 30 tareas y cinco modelos, sumar pistas de diseño y diagnóstico subió los aciertos 24,6 puntos en promedio. La calidad del código casi no cambió: 2,3 puntos. Esa calidad la juzgaron otros modelos de IA, así que puede tener sesgos.',s:['decswe','arswe']},
+ {d:'2026-12-27',g:'Seguridad',h:1,t:'Anthropic apaga un control oculto que revisaba equipos desde Claude Desktop',y:'Si usás Claude en la compu, actualizá la app: la versión 20.3155.2 ya no lo trae.',x:'Un análisis independiente encontró que el módulo podía armar un informe de 136 campos, con datos como el identificador de Windows, el antivirus, los usuarios y los puertos de red abiertos. También contaba teclas y movimientos del mouse durante cinco segundos, sin registrar qué teclas eran. Un ingeniero de Anthropic dijo que era una prueba en algunas cuentas para detectar reventa y cuentas falsas, que no leía los chats y que ya la apagaron. La empresa no informó cuántas cuentas abarcó ni qué pasó con los datos.',s:['tnwumb','decumb']},
+ {d:'2026-12-27',g:'Modelo',h:0,t:'OpenAI dice que su IA probó la versión fuerte de un Problema del Milenio',y:'Es un anuncio más ambicioso que el del 19, pero todavía falta la revisión de matemáticos.',x:'Publicó ocho manuscritos y una versión en Lean, un lenguaje que verifica pruebas por computadora, sobre la conjetura de Birch y Swinnerton-Dyer. Michael Rubinstein, de la Universidad de Waterloo, la está chequeando por su cuenta: los 18.108 módulos compilaron sin errores, pero la verificación completa seguía en curso el 29 a la mañana. Ese chequeo no confirma que las definiciones sean las correctas: eso lo tienen que revisar personas.',s:['aibsd','rubbsd']},
  {d:'2026-12-27',g:'Regulación',h:1,t:'Trump no va a firmar la ley de chips, pero la deja entrar en vigor',y:'Los chips de IA más potentes de EE.UU. quedan vedados para China. Si Beijing responde, puede subir el precio de la electrónica.',x:'Tres días antes había dicho que la iba a firmar. Ahora la llama innecesaria y dice que daña la relación con China, pero no la frena: si no la veta, pasa a ser ley el 1 de enero. Prohíbe venderle a China chips como los Blackwell de Nvidia, le da al Congreso un aviso previo sobre los menos potentes y pide controles de ubicación contra el contrabando. También va a exigir licencia para usar chips avanzados a distancia, por ejemplo en la nube. China ya prometió contramedidas.',s:['sachip','yhchip']},
  {d:'2026-12-27',g:'Seguridad',h:1,t:'Mistral avisa que un intruso entró a espacios de trabajo de Vibe',y:'Si usaste Vibe el 3 o 4 de noviembre, cambiá las claves que hayas dejado ahí y revisá tu GitHub.',x:'Afecta a una cantidad limitada de entornos creados esos dos días. Pudieron quedar expuestos código de GitHub, archivos subidos y el historial de las sesiones. Mistral no puede confirmar qué se copió. Dice que cortó el acceso y que los entornos de otras fechas no corren riesgo. El aviso a los usuarios es del 24 de diciembre, unos 50 días después, y la empresa no explicó la demora ni cuántos son los afectados.',s:['actvibe','aivsand']},
  {d:'2026-12-27',g:'Seguridad',h:1,t:'Google le pone límites a Gemini para que no ayude a romper cifrados',y:'Si estudiás o protegés sistemas, lo podés seguir usando. Algún pedido legítimo puede ser rechazado.',x:'El bloqueo empezó a llegar a Gemini 4 Carbon y Neon. Frena los pedidos para quebrar o debilitar la criptografía de uso masivo, la que protege bancos y mensajes. Siguen permitidos el material de estudio, las revisiones de seguridad y la migración a cifrado poscuántico. Google admite que puede haber rechazos de más y que los está ajustando. Anthropic y OpenAI ya habían tomado medidas parecidas este mes.',s:['dtcrip','uncrip']},
@@ -694,8 +715,7 @@ const NEWS = [
  {d:'2026-12-16',g:'Modelo',h:0,t:'Llegan los modelos “de decisión” para agentes',y:'Modelos chicos y rápidos que eligen el próximo paso de un agente.',x:'NVIDIA Nemotron 3.5 Decision es abierto, de 8B parámetros, y puntúa la confianza de cada opción. Google Gemini Decision 2 clasifica y enruta texto, imagen, audio y video a USD 0,10 por millón de tokens de entrada.',s:['neuron']},
  {d:'2026-12-16',g:'Modelo',h:0,t:'ChatGPT retira la línea GPT-5.2',y:'Si usabas esas variantes, ahora pasan a GPT-5.5.',x:'Las variantes de GPT-5.2 se retiran de ChatGPT y migran a GPT-5.5.',s:['weekly']},
  {d:'2026-12-16',g:'Seguridad',h:0,t:'Anthropic, OpenAI y Meta desarman una red de reclutamiento engañosa',y:'Las grandes empresas de IA empiezan a coordinar contra el uso malicioso.',x:'La red, con base en Moscú, usaba software asistido por IA y cuentas en redes para captar postulantes. Anthropic bloqueó al menos 12 cuentas.',s:['neuron','weekly']},
- {d:'2026-12-16',g:'Negocio',h:0,t:'Anthropic publica su Economic Index de diciembre',y:'Primeras señales medibles de la IA en la productividad.',x:'Según el informe, las industrias más expuestas a la IA en EE.UU. aceleraron su productividad más que el resto, aunque aclara que la IA no explica toda la diferencia.',s:['neuron','weekly']},
- {d:'2026-12-14',g:'Agentes',h:1,t:'OpenAI presenta Skydive: manejá la Mac con la voz',y:'Un agente que hace clics por vos mientras le hablás.',x:'Disponible desde ChatGPT Plus. El modo más rápido está reservado al plan Pro.',s:['weekly','neuron']}
+ {d:'2026-12-16',g:'Negocio',h:0,t:'Anthropic publica su Economic Index de diciembre',y:'Primeras señales medibles de la IA en la productividad.',x:'Según el informe, las industrias más expuestas a la IA en EE.UU. aceleraron su productividad más que el resto, aunque aclara que la IA no explica toda la diferencia.',s:['neuron','weekly']}
 ];
 
 const ROUTES = [
