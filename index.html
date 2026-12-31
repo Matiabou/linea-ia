@@ -296,7 +296,7 @@ footer p{color:#aab2c0;margin-top:12px}
       <div class="bar"><i id="flapBar"></i></div>
     </div>
     <div class="stats">
-      <div class="st w"><span>Última actualización</span><b id="upd">30 dic 2026 · 08:40 (ARG)</b></div>
+      <div class="st w"><span>Última actualización</span><b id="upd">31 dic 2026 · 08:50 (ARG)</b></div>
       <div class="st"><span>Cambios en el mapa</span><b id="nChg">0</b></div>
       <div class="st"><span id="nRange">Noticias revisadas</span><b id="nNews">0</b></div>
     </div>
@@ -395,7 +395,7 @@ footer p{color:#aab2c0;margin-top:12px}
 
 <script>
 {
-const EDITION = '2026-12-30';
+const EDITION = '2026-12-31';
 
 const CATS = [
  {id:'t',n:'Texto y razonamiento',q:'Escribir, analizar, pensar',c:'--t',i:'message-square',
@@ -446,7 +446,24 @@ const CHANGES = [
 ];
 
 const TAGS = {Modelo:['--t','cpu'],Herramienta:['--i','wrench'],Agentes:['--g','bot'],Negocio:['--m','briefcase'],Regulación:['--r','scale'],Seguridad:['--c','shield']};
-const S = {goexf:['Blog de Google · 29 dic','https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/'],
+const S = {decgrok:['The Decoder · 30 dic','https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/'],
+ yhgrok:['Reuters en Yahoo · 30 dic','https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html'],
+ ocgrok:['OfficeChai · 30 dic','https://officechai.com/ai/elon-musk-calls-new-york-times-a-sht-rag-says-he-had-cut-anthropics-usage-off-at-spacex-tesla-instead-of-other-way-around/'],
+ deczdr:['The Decoder · 30 dic','https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/'],
+ clzdr:['Ayuda de Claude','https://support.claude.com/en/articles/15425695'],
+ decqwi:['The Decoder · 30 dic','https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/'],
+ feqwi:['Fello AI · 30 dic','https://felloai.com/qwen-image-3-5/'],
+ decmat:['The Decoder · 30 dic','https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/'],
+ awant:['AI Weekly · 30 dic','https://aiweekly.co/alerts/anthropic-blocked-break-in-attempts-around-google-breach-window'],
+ deckr:['The Decoder · 30 dic','https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/'],
+ aikr:['ai.info · 30 dic','https://ai.info/news/south-korea-public-call-centers-ai-agent-guidelines'],
+ sdsw:['ByteDance Seed · 29 dic','https://seed.bytedance.com/en/blog/world-model-seedworld-launch'],
+ decsw:['The Decoder · 30 dic','https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/'],
+ fcaag:['FCA · 29 dic','https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf'],
+ aifca:['ai.info · 30 dic','https://ai.info/news/fca-warning-ai-agents-investing-consumers'],
+ aihear:['ai.info · 30 dic','https://ai.info/news/house-ai-ceos-hearing-february-2027'],
+ pallone:['Comité de Energía y Comercio (demócratas) · 29 dic','https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos'],
+ goexf:['Blog de Google · 29 dic','https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/'],
  thngem:['The Hacker News · 29 dic','https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html'],
  clumb:['Ayuda de Claude','https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude'],
  awumb:['AI Weekly · 29 dic','https://aiweekly.co/ai-news-today/edition/2026-12-29'],
@@ -532,26 +549,7 @@ const S = {goexf:['Blog de Google · 29 dic','https://blog.google/innovation-and
  msagent:['ai.info · 24 dic','https://ai.info/news/microsoft-ai-attacker-agents-inference-costs'],
  nygov:['Gobierno de Nueva York · 24 dic','https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law'],
  cohaa:['Cohere · 23 dic','https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination'],
- neuron:['The Neuron · 16 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/'],
- weekly:['AI Weekly · 16 dic','https://aiweekly.co/ai-news-today/edition/2026-12-16'],
- devto:['AI Daily Digest · 17 dic','https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498'],
- daim:['Daimonia · 17 dic','https://daimonia.ai/ai-news/2026-12-17/'],
- neowin:['Neowin · 16 dic','https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/'],
- gblog:['Blog de Google · 16 dic','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/'],
- cbs:['CBS News · 16 dic','https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/'],
- hill:['The Hill · 16 dic','https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/'],
- tc:['TechCrunch · 16 dic','https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/'],
- dec17:['The Decoder · 17 dic','https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/'],
- tcmeta:['TechCrunch · 16 dic','https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/'],
- engad:['Engadget · 16 dic','https://engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses'],
  n17:['The Neuron · 17 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/'],
- decpi:['The Decoder · 17 dic','https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/'],
- dealr:['Dealroom · 16 dic','https://dealroom.co/news/182611-physical-intelligence-raises-1-5b-at-20-6b-to-build-robot-brains/'],
- sang:['SiliconANGLE · 16 dic','https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/'],
- circ:['Daily Circuit · 17 dic','https://clearintelligence.substack.com/p/daily-circuit-december-17-2026'],
- rust:['Changelog de Claude · 16 dic','https://claude.com/changelog/rust-sdk-for-claude-api'],
- unite:['Unite AI · 16 dic','https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/'],
- aien:['AI eNews · 17 dic','https://aienews.org/digest/2026-12-17/'],
  bloom:['Bloomberg · 17 dic','https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate'],
  n18:['The Neuron · 18 dic','https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/'],
  aien18:['AI eNews · 18 dic','https://aienews.org/digest/2026-12-18/'],
@@ -573,7 +571,6 @@ const S = {goexf:['Blog de Google · 29 dic','https://blog.google/innovation-and
  unnanda:['Unite AI · 18 dic','https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/'],
  tnwms:['The Next Web · 18 dic','https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities'],
  axmeta:['Axios · 19 dic','https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy'],
- beri:['Beri · 16 dic','https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist'],
  tnwpre:['The Next Web · 20 dic','https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus'],
  dev21:['AI Daily Digest · 21 dic','https://dev.to/hiroki-ii-ai/ai-daily-digest-december-21-2026-anthropic-walls-off-pretraining-research-openai-claims-a-oll'],
  weekly20:['AI Weekly · 20 dic','https://aiweekly.co/ai-news-today/edition/2026-12-20'],
@@ -629,6 +626,14 @@ const S = {goexf:['Blog de Google · 29 dic','https://blog.google/innovation-and
  clsod:['Documentación de Claude','https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches']};
 
 const NEWS = [
+ {d:'2026-12-30',g:'Negocio',h:1,t:'SpaceX habría usado Claude para entrenar a Grok durante más de un año',y:'Para vos no cambia nada. Copiar respuestas de un modelo rival suele violar sus términos de uso.',x:'Lo publicó The New York Times, que cita a más de una docena de empleados y exempleados y memos internos. Dice que ingenieros usaron cuentas personales y servicios de terceros cuando Anthropic les cortó el acceso, y que los proyectos se cerraron tras las quejas de la empresa. Musk lo relativiza: habla de una cantidad “microscópica” de ejemplos de código y asegura que el que cortó el uso de Claude fue él. Anthropic no respondió a Reuters.',s:['yhgrok','decgrok','ocgrok']},
+ {d:'2026-12-30',g:'Seguridad',h:1,t:'Claude Opus 5.6 guarda 30 días los datos de empresas que tenían retención cero',y:'Si tu empresa contrató retención cero, revisá qué modelo usa. En las apps de Claude para particulares no cambia nada.',x:'La regla ya regía para los modelos Fable y Mythos, y alcanza a Opus 5.6 desde su salida, el 21 de diciembre. Vale también en Claude Code, Amazon Bedrock, Google Cloud y Microsoft Foundry. Anthropic dice que necesita comparar pedidos entre sí para detectar ataques y que no entrena con esos datos. Algunas empresas pueden pedir una excepción o usar un sistema en beta que guarda los datos en su propia nube. Opus 5.5 mantiene las condiciones de antes.',s:['deczdr','clzdr']},
+ {d:'2026-12-30',g:'Seguridad',h:1,t:'Alphabet declara “relevante” el robo de código de Gemini, y Anthropic habría frenado intentos parecidos',y:'No hay señales de que hayan tocado datos de usuarios. Todavía no se sabe si se llevaron los pesos.',x:'Alphabet usó esa palabra en un informe a la SEC, el regulador de la bolsa de EE.UU., y el Financial Times dice que investiga el FBI. Según una sola fuente anónima de Reuters, Anthropic detectó y bloqueó intentos similares, sin robo de código, datos ni modelos. La empresa no lo confirmó, y Reuters no pudo establecer si detrás está el mismo atacante.',s:['decmat','awant']},
+ {d:'2026-12-30',g:'Modelo',h:1,t:'Alibaba lanza Qwen-Image-3.5, hecho para editar una imagen muchas veces',y:'Sirve si retocás la misma imagen paso a paso. Se usa con cuenta de desarrollador y se paga por imagen.',x:'Alibaba dice que mantiene los detalles después de más de 100 ediciones seguidas, pero no publicó mediciones ni hay pruebas independientes. Acepta hasta 10 imágenes de referencia, genera PNG con fondo transparente y escribe texto en decenas de idiomas. Cuesta USD 0,012 por imagen en 1K y 0,024 en 2K, más 0,008 por cada imagen que le mandás. Esta vez no liberó los pesos: no se puede correr en tu equipo.',s:['decqwi','feqwi']},
+ {d:'2026-12-30',g:'Regulación',h:1,t:'Corea del Sur autoriza a sus empleados públicos a cortarles a los agentes de IA',y:'Si un agente llama por vos, que se presente como IA. Los trámites que piden identidad los tenés que hacer vos.',x:'La guía de emergencia cubre los centros de atención del Estado. Se puede cortar si el agente no dice que es una IA, insulta, ocupa la línea demasiado tiempo o llama una y otra vez. Cortar no afecta la evaluación del empleado. Si hay riesgo para la vida o la seguridad de alguien, la llamada se atiende igual. El uso semanal de estos agentes pasó de unas 23.000 a 1,17 millones de personas entre octubre y diciembre.',s:['deckr','aikr']},
+ {d:'2026-12-29',g:'Modelo',h:0,t:'ByteDance presenta SeedWorld, mundos 3D interactivos que se pueden programar',y:'Todavía no lo podés probar: es solo para empresas invitadas, con lista de espera.',x:'Arma escenas con física y sonido a partir de un texto, una imagen, un video o un boceto. Después definís la cámara, el movimiento de los objetos y qué evento dispara cada cosa, con teclado, mouse o palabras. También sirve para entrenar robots en simulación. ByteDance dice que lidera cinco pruebas públicas; son resultados propios.',s:['sdsw','decsw']},
+ {d:'2026-12-29',g:'Agentes',h:0,t:'El regulador financiero británico pide cuidado con los agentes de IA que invierten por vos',y:'Nunca le pases a un agente la clave del banco. Usalo para investigar y aprobá vos cada operación.',x:'La FCA recomienda saber cómo frenar al agente o sacarle el acceso, y preguntarle al banco si lo permite: romper sus condiciones puede dejarte sin ayuda si algo sale mal. En su encuesta a 667 adultos del Reino Unido, el 12% dejaría que un agente invierta 100 libras sin aprobar cada operación.',s:['fcaag','aifca']},
+ {d:'2026-12-29',g:'Regulación',h:0,t:'El Congreso de EE.UU. cita a los jefes de cinco grandes empresas de IA',y:'Es una audiencia, no una ley. Puede marcar qué reglas se discuten en 2027.',x:'Será el 9 de febrero en el Comité de Energía y Comercio de la Cámara de Representantes. Están convocados Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) y Elon Musk (SpaceX). Frank Pallone, que va a presidir el comité, quiere límites “fuertes y exigibles”. Según la agencia UPI, los cinco aceptaron declarar.',s:['pallone','aihear']},
  {d:'2026-12-29',g:'Seguridad',h:1,t:'Roban código de dos modelos Gemini 4 de Google',y:'Google no vio accesos a datos de usuarios y dice que sus productos funcionan normal.',x:'El 24 y 25 de diciembre, un atacante aprovechó una falla ligada a la credencial de un empleado y entró a un entorno de pruebas aislado en la nube. Copió código de versiones de Gemini 4 Hydrogen y Carbon. Google no aclara si también se llevó los pesos, los archivos con lo que el modelo aprendió. Dice que cortó el acceso, que no hay señales de que hayan tocado otros modelos y que trabaja con la policía.',s:['goexf','thngem']},
  {d:'2026-12-29',g:'Seguridad',h:1,t:'Anthropic aclara a cuántas cuentas alcanzó el control oculto de Claude',y:'Actualizá Claude en la compu para sacar lo que queda del código. Ya está apagado para todos.',x:'Dice que fue una prueba antifraude del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra. Team, Enterprise, la API y Claude Code en la terminal quedaron afuera. Asegura que no leyó chats ni documentos y que está borrando los datos, salvo los que la ley le obligue a guardar. Las apps de iPhone y Android tenían una prueba parecida: también está apagada y el código sale en próximas versiones.',s:['clumb','awumb']},
  {d:'2026-12-29',g:'Regulación',h:1,t:'PlayStation avisa que puede entrenar IA con los datos de sus jugadores',y:'No hay un botón para negarte. Podés limitar los anuncios personalizados y las transcripciones de voz.',x:'La política rige desde el 29 de septiembre, pero los correos llegaron cerca de Navidad. Permite usar información personal para desarrollar y entrenar IA. Sony no dijo qué datos usaría, para qué, ni si ya empezó. En el Reino Unido, el Espacio Económico Europeo y Suiza se puede presentar una objeción con un formulario en algunos casos. La política no aclara que esos ajustes dejen tus datos fuera del entrenamiento.',s:['tnwps','pcgps']},
@@ -721,25 +726,6 @@ const NEWS = [
  {d:'2026-12-17',g:'Modelo',h:0,t:'Thinking Machines abre Inkling Interaction, IA que escucha mientras responde',y:'Un asistente de voz y video que decide solo cuándo hablar.',x:'Sigue tu voz, tu cámara o tu pantalla en tiempo real y puede pasarle tareas difíciles a otros agentes. Tiene unos 410.000 millones de parámetros. Hay una demo web gratis solo en EE.UU. (sesiones de seis minutos) y lista de espera para desarrolladores.',s:['tctml','aien18']},
  {d:'2026-12-17',g:'Modelo',h:0,t:'Meta lanza Muse Realtime Voice para desarrolladores',y:'Agentes de voz en tiempo real a bajo costo.',x:'Más de 200 voces en 11 idiomas, a USD 0,02 por minuto más el costo de razonamiento.',s:['n18','aien18']},
  {d:'2026-12-17',g:'Regulación',h:0,t:'EE.UU. va a fondo con el contrabando de chips de NVIDIA',y:'El control de exportación de chips para IA se endurece.',x:'Ante el Comité Bancario del Senado, el secretario de Comercio Howard Lutnick dijo que Alice Huang, ex ejecutiva de Megaspeed, va a ser acusada formalmente “muy pronto”. El senador Mark Warner, además, va a investigar si el contrabando llegó a empresas ligadas a la matriz de Megaspeed.',s:['bloom','n17']},
- {d:'2026-12-16',g:'Modelo',h:1,t:'Meta lanza Muse Video 2 y Muse Image 2',y:'Un nuevo candidato fuerte para hacer video con IA, con sonido incluido.',x:'Muse Video 2 genera clips de 4 a 30 segundos en 720p con audio sincronizado, a USD 0,08 por segundo, y puede continuar una escena desde el último cuadro. Artificial Analysis lo ubica primero en cinco de sus seis rankings de video. Muse Image 2 mejora el realismo y el texto, a USD 0,01 por imagen. Los dos están en la app Muse y en la API.',s:['dec17','tcmeta']},
- {d:'2026-12-16',g:'Agentes',h:0,t:'Muse, el agente de Meta, llega a sus anteojos',y:'Un asistente que ve lo que ves y te ayuda, por ejemplo, a comprarlo.',x:'Beta en Estados Unidos para Ray-Ban Meta, Oakley Meta y Meta Glasses. Hay que elegir entre Muse y Meta AI (uno a la vez), tiene un cupo semanal gratis y todavía no hace llamadas, mensajes ni navegación.',s:['engad','n17']},
- {d:'2026-12-16',g:'Modelo',h:1,t:'Physical Intelligence presenta π1 y levanta USD 1.500 millones',y:'Los robots empiezan a encadenar tareas largas, como cocinar o desempacar.',x:'π1 es su primer modelo entrenado con movimientos de robots junto con texto, imagen y video. En pruebas internas sostuvo tareas de casi siete minutos, contra 39 segundos del anterior. La ronda, liderada por Avenir y Lux Capital, la valúa en USD 20.600 millones.',s:['decpi','dealr','circ']},
- {d:'2026-12-16',g:'Negocio',h:0,t:'Databricks levanta USD 4.000 millones y ya vale 236.000 millones',y:'La plata sigue yendo a las plataformas de datos para IA.',x:'Ronda liderada por TPG. Sus ingresos anualizados superan los USD 8.000 millones. Va a invertir en sus asistentes Genie y en Unity Ontology, y no descarta compras.',s:['sang','circ']},
- {d:'2026-12-16',g:'Herramienta',h:0,t:'Claude estrena SDK oficial para Rust',y:'Si programás en Rust, ya no hace falta una librería no oficial.',x:'Beta pública para usar la API de Messages y Claude Managed Agents. Se instala con cargo add anthropic. Puede tener cambios incompatibles antes de la versión 1.0.',s:['rust','n17']},
- {d:'2026-12-16',g:'Negocio',h:0,t:'Character.AI se vende por USD 24,7 millones',y:'Si la usás, conservás tu cuenta, tus personajes y tus chats.',x:'Un juez de quiebras aprobó la venta de la app a Smirks and Pangs Acquisition, respaldada por Octave, por sobre una oferta de USD 40 millones que quedó descalificada. Las cuentas y datos de menores de 18 no se transfieren.',s:['unite','aien']},
- {d:'2026-12-16',g:'Seguridad',h:1,t:'Google DeepMind presenta Gemini Titanium, su modelo de ciberseguridad',y:'La IA para encontrar y parchar fallas, en manos de defensores verificados.',x:'Según Google, en pruebas con el equipo de Chrome encontró cinco veces más vulnerabilidades verificadas que modelos de su nivel. El acceso es restringido, a través de Fairwind Beacon, para operadores de infraestructura crítica, gobiernos aliados e investigadores autorizados.',s:['devto','neowin','daim']},
- {d:'2026-12-16',g:'Modelo',h:1,t:'Gemini Live 1 y Live Duplex 1: voz que escucha mientras habla',y:'Conversaciones por voz más naturales, que reaccionan a lo que ven en video o en pantalla.',x:'Live Duplex 1 es el primer modelo full-duplex de Google: ve, escucha y habla a la vez (por ahora, sobre todo en inglés). Live 1 es para agentes de voz en más de 70 idiomas. Los dos se prueban en Google AI Studio y la API; Live 1 llega también a la app de Gemini en el celular.',s:['gblog','daim']},
- {d:'2026-12-16',g:'Regulación',h:1,t:'Cuatro estados de EE.UU. demandan a los grandes laboratorios de IA',y:'Piden frenar los modelos de “alto riesgo” hasta que un tercero verifique que son seguros.',x:'Kentucky, New Hampshire, Nuevo México y Rhode Island demandaron a Anthropic, Google, Meta, OpenAI, SpaceX, Alibaba, DeepSeek, Moonshot AI y Z.ai ante un tribunal federal de Rhode Island.',s:['cbs','daim']},
- {d:'2026-12-16',g:'Regulación',h:0,t:'Google paga USD 1.000 millones por dar Gemini a menores de 13',y:'Padres y escuelas van a poder apagar la IA en la Búsqueda y en Gemini.',x:'Acuerdo con la FTC por ofrecer Gemini a chicos sin permiso de los padres. Es el mayor acuerdo por privacidad infantil hasta ahora.',s:['hill','devto']},
- {d:'2026-12-16',g:'Negocio',h:0,t:'Replit compra Cline, el agente de código abierto',y:'Si usás Cline, la extensión sigue andando, pero los créditos terminan el 15 de enero.',x:'Pago en acciones, la compra más grande de Replit. Cline sigue siendo open source (Apache 2.0) y funciona con tu propio proveedor de modelos. Créditos, ClinePass y planes Teams dejan de funcionar el 15 de enero de 2027.',s:['devto','beri']},
- {d:'2026-12-16',g:'Herramienta',h:0,t:'Adobe suma un interruptor para apagar la IA generativa',y:'Podés usar Photoshop y Lightroom sin funciones generativas.',x:'La opción empieza por Photoshop y Lightroom y se va a extender al resto de Creative Cloud.',s:['tc','daim']},
- {d:'2026-12-16',g:'Modelo',h:1,t:'Google lanza Lyria 4 para crear y editar música',y:'Podés subir tus grabaciones y pedir cambios en una sección o un instrumento.',x:'Genera temas de hasta cinco minutos con un esquema por secciones. Disponible en Flow Music, AI Studio, la API de Gemini y la app de Gemini.',s:['neuron','weekly']},
- {d:'2026-12-16',g:'Herramienta',h:0,t:'Claude Code suma conversaciones por voz',y:'Programar describiendo la tarea en voz alta, sin teclear.',x:'Beta para los planes Pro, Max, Ultra y Team, en sesiones web y de escritorio.',s:['neuron']},
- {d:'2026-12-16',g:'Agentes',h:1,t:'Gemini ya puede usar tu Mac, gratis',y:'El uso del escritorio deja de ser exclusivo de los planes pagos.',x:'Para cuentas personales en Estados Unidos, India, Japón y Corea del Sur. Pide permisos por app y aprobación para acciones sensibles.',s:['neuron','weekly']},
- {d:'2026-12-16',g:'Modelo',h:0,t:'Llegan los modelos “de decisión” para agentes',y:'Modelos chicos y rápidos que eligen el próximo paso de un agente.',x:'NVIDIA Nemotron 3.5 Decision es abierto, de 8B parámetros, y puntúa la confianza de cada opción. Google Gemini Decision 2 clasifica y enruta texto, imagen, audio y video a USD 0,10 por millón de tokens de entrada.',s:['neuron']},
- {d:'2026-12-16',g:'Modelo',h:0,t:'ChatGPT retira la línea GPT-5.2',y:'Si usabas esas variantes, ahora pasan a GPT-5.5.',x:'Las variantes de GPT-5.2 se retiran de ChatGPT y migran a GPT-5.5.',s:['weekly']},
- {d:'2026-12-16',g:'Seguridad',h:0,t:'Anthropic, OpenAI y Meta desarman una red de reclutamiento engañosa',y:'Las grandes empresas de IA empiezan a coordinar contra el uso malicioso.',x:'La red, con base en Moscú, usaba software asistido por IA y cuentas en redes para captar postulantes. Anthropic bloqueó al menos 12 cuentas.',s:['neuron','weekly']},
- {d:'2026-12-16',g:'Negocio',h:0,t:'Anthropic publica su Economic Index de diciembre',y:'Primeras señales medibles de la IA en la productividad.',x:'Según el informe, las industrias más expuestas a la IA en EE.UU. aceleraron su productividad más que el resto, aunque aclara que la IA no explica toda la diferencia.',s:['neuron','weekly']}
 ];
 
 const ROUTES = [
